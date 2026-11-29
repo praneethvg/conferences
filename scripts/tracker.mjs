@@ -83,7 +83,7 @@ export function inWindow(event, window) {
   return event.end >= window.start && event.start < window.end;
 }
 
-function normalizeEvent(event) {
+export function normalizeEvent(event) {
   if (typeof event.name !== "string" || !event.name.trim()) throw new Error("Event name is missing");
   const start = dateOnly(event.start);
   const end = dateOnly(event.end ?? event.start);
@@ -152,7 +152,7 @@ export function parseDevelopersFeed(records, source) {
   return events;
 }
 
-function decodeEntities(text) {
+export function decodeEntities(text) {
   return text.replace(/&(?:amp|quot|apos|lt|gt|nbsp|ndash|mdash);|&#(?:x[0-9a-f]+|\d+);/gi, (entity) => {
     const named = { "&amp;": "&", "&quot;": '"', "&apos;": "'", "&lt;": "<", "&gt;": ">", "&nbsp;": " ", "&ndash;": "-", "&mdash;": "-" };
     if (named[entity.toLowerCase()]) return named[entity.toLowerCase()];
@@ -416,12 +416,15 @@ export function deduplicate(events) {
   for (const event of events) {
     const name = normalizedName(event.name);
     const matches = merged.map((existing, index) => {
-      if (existing.start !== event.start) return -1;
       const otherName = normalizedName(existing.name);
       const sameUrl = canonicalUrl(existing.url) === canonicalUrl(event.url);
+      const officialOverlap = (rank[event.evidence] > 0 || rank[existing.evidence] > 0)
+        && !event.stale && !existing.stale && name === otherName && sameUrl
+        && event.start <= existing.end && existing.start <= event.end;
+      if (existing.start !== event.start) return officialOverlap ? index : -1;
       if (name === otherName && (sameCity(existing.city, event.city) || sameUrl)) return index;
       const related = Math.min(name.length, otherName.length) >= 8
-        && (normalizedName(event.name.split(":")[0]) === otherName || normalizedName(existing.name.split(":")[0]) === name);
+        && (normalizedName(event.name.split(/[(:]/)[0]) === otherName || normalizedName(existing.name.split(/[(:]/)[0]) === name);
       return related && sameUrl && sameCity(existing.city, event.city) ? index : -1;
     }).filter((index) => index !== -1);
     if (matches.length !== 1) {
@@ -433,6 +436,7 @@ export function deduplicate(events) {
     const preferred = rank[event.evidence] > rank[existing.evidence] ? event : existing;
     const conflict = event.end !== existing.end && rank[event.evidence] === 0 && rank[existing.evidence] === 0;
     const locationConflict = !sameCity(existing.city, event.city) && preferred.evidence === "Feed only";
+    const dateCorrection = preferred.evidence !== "Feed only" && (event.start !== existing.start || event.end !== existing.end);
     merged[index] = {
       ...preferred,
       topics: TOPICS.filter((topic) => existing.topics.includes(topic) || event.topics.includes(topic)),
@@ -441,6 +445,8 @@ export function deduplicate(events) {
       alternateEnds: preferred.evidence === "Feed only" ? [...new Set([...(existing.alternateEnds ?? []), ...(event.alternateEnds ?? []), ...(conflict ? [existing.end, event.end] : [])])].sort() : [],
       locationConflict: preferred.evidence === "Feed only" && Boolean(existing.locationConflict || event.locationConflict || locationConflict),
       alternateCities: preferred.evidence === "Feed only" ? [...new Set([...(existing.alternateCities ?? []), ...(event.alternateCities ?? []), ...(locationConflict ? [existing.city, event.city] : [])])].sort() : [],
+      reportedRanges: [...new Set([...(existing.reportedRanges ?? []), ...(event.reportedRanges ?? []),
+        ...(dateCorrection ? [`${existing.start} - ${existing.end}`, `${event.start} - ${event.end}`] : [])])].sort(),
     };
   }
   return merged.sort((a, b) => a.start.localeCompare(b.start) || a.name.localeCompare(b.name));
@@ -496,7 +502,7 @@ function link(label, url) {
 }
 
 export function renderMarkdown(snapshot) {
-  const { window, generatedAt, events, checks, watchlist } = snapshot;
+  const { window, generatedAt, events, checks, watchlist, discoveryCoverage = [] } = snapshot;
   const warnings = checks.filter((check) => check.status !== "ok");
   const verified = events.filter((event) => event.evidence !== "Feed only" && !event.stale).length;
   const feedOnly = events.filter((event) => event.evidence === "Feed only").length;
@@ -518,7 +524,7 @@ export function renderMarkdown(snapshot) {
     "",
     "## Upcoming events",
     "",
-    "Feed-only dates are community-reported, **not officially confirmed**. An official link or successful page fetch alone is not date verification. Retained entries from unavailable sources are explicitly marked stale with their last verification date. Consult the organizer before booking travel.",
+    "Feed-only dates are reported by external feeds/calendars, **not officially confirmed**. An official link or successful page fetch alone is not date verification. Retained entries from unavailable sources are explicitly marked stale with their last verification date. Consult the organizer before booking travel.",
     "",
     "Ticket prices are separately checked against official pages, not inferred from feed dates. Listed offers can span ticket types; eligibility, taxes and availability may vary. \"Not found\" does not mean free. Follow the price or registration link for current terms.",
     "",
@@ -529,14 +535,23 @@ export function renderMarkdown(snapshot) {
       const sources = event.sources.map((url, index) => link(`source ${index + 1}`, url)).join(", ");
       const conflict = event.dateConflict ? `; **conflicting end dates: ${event.alternateEnds.map(cell).join(", ")}**` : "";
       const evidence = event.stale ? `**Stale: source unavailable**; last verified ${cell(event.lastVerifiedAt)}` : cell(event.evidence);
+      const correction = event.reportedRanges?.length ? `; organizer range used (reported ranges: ${event.reportedRanges.join(", ")})` : "";
       const location = event.locationConflict ? `**Location conflict:** ${event.alternateCities.map(cell).join(" / ")}` : cell(event.city);
       const price = event.price ? link(event.price.label, event.price.url)
         : event.pricingUrl ? `Not found; ${link("check pricing", event.pricingUrl)}` : "Not found";
       const registration = event.registrationUrl ? link(event.registrationLabel ?? "Register", event.registrationUrl) : "Not found";
       const staleTickets = event.stale || event.ticketsStale ? ` (stale; checked ${cell(event.ticketCheckedAt ?? "previous refresh")})` : "";
-      return `| ${dates}${event.start < window.start ? " (ongoing)" : ""} | ${link(event.name, event.url)} | ${location} | ${event.topics.join(", ")} | ${price}${event.price ? staleTickets : ""} | ${registration}${event.registrationUrl ? staleTickets : ""} | ${evidence}${conflict}; ${sources} |`;
+      return `| ${dates}${event.start < window.start ? " (ongoing)" : ""} | ${link(event.name, event.url)} | ${location} | ${event.topics.join(", ")} | ${price}${event.price ? staleTickets : ""} | ${registration}${event.registrationUrl ? staleTickets : ""} | ${evidence}${conflict}${correction}; ${sources} |`;
     }),
     ...(events.length ? [] : ["", "**No matching events found.** This does not mean no US conferences exist. Review source coverage below."]),
+    "",
+    "## Discovery coverage",
+    "",
+    "Counts below are after US/date filtering and merging. Events can appear in multiple sources. \"Only discovery source\" means no other configured discovery feed contributes that row; an official watchlist page may still support it.",
+    "",
+    "| Discovery source | Events in final list | Only discovery source |",
+    "| --- | ---: | ---: |",
+    ...discoveryCoverage.map((source) => `| ${link(source.name, source.url)} | ${source.events} | ${source.exclusive} |`),
     "",
     "## Official watchlist",
     "",
@@ -563,6 +578,9 @@ export function renderMarkdown(snapshot) {
     "",
     "- Discovery: [confs.tech / conference-data](https://github.com/tech-conferences/conference-data), community-maintained data under its [MIT license](https://github.com/tech-conferences/conference-data/blob/main/LICENSE.md). Records are filtered, normalized, classified, and sometimes corrected using official sources. See [NOTICE](./NOTICE).",
     "- Discovery: [developers.events / Developers Conferences Agenda](https://github.com/scraly/developers-conferences-agenda) by Aurelie Vache and contributors, content under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Its records are filtered, normalized, classified, merged, and sometimes corrected here. **Noncommercial use only under that license; do not assume this combined dataset is MIT-licensed.** Per-row source links preserve provenance; see [NOTICE](./NOTICE).",
+    "- Discovery: [Linux Foundation AI calendar](https://events.linuxfoundation.org/calendar/ai-conferences/); its [default content terms](https://www.linuxfoundation.org/legal/terms) use [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) unless otherwise stated. Calendar-reported dates are not organizer confirmation; factual records are normalized and merged here.",
+    "- Organizer discovery: [AI Accelerator Institute](https://world.aiacceleratorinstitute.com/). Only factual names, dates, supported US cities and official event links are persisted; page prose and embedded user data are not redistributed.",
+    "- VDURA is not ingested: its [terms](https://www.vdura.com/terms-of-use/) prohibit redistribution without written permission.",
     "- Official verification: matching Schema.org Event data or a narrowly scoped, tested official-page adapter. Missing or ambiguous evidence stays unverified.",
     "- US in-person and hybrid events only; virtual-only events and confirmed cancelled/postponed events are excluded.",
     "- Public feeds are not exhaustive and can contain errors. Conferences absent from the feed or without supported official metadata can be missed. Add sources or adapters to improve coverage.",

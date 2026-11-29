@@ -11,6 +11,16 @@
       "type": "developers-events",
       "name": "developers.events",
       "url": "https://developers.events/all-events.json"
+    },
+    {
+      "type": "lf-ai-calendar",
+      "name": "Linux Foundation AI calendar",
+      "url": "https://events.linuxfoundation.org/calendar/ai-conferences/"
+    },
+    {
+      "type": "aiai-calendar",
+      "name": "AI Accelerator Institute",
+      "url": "https://world.aiacceleratorinstitute.com/"
     }
   ],
   "official": [

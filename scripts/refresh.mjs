@@ -6,10 +6,20 @@ import {
   textEvents, namesMatch, normalizedName, reconcileOfficial, deduplicate, mapLimit, fetchText, renderMarkdown, TOPICS,
 } from "./tracker.mjs";
 import { ticketDetails } from "./tickets.mjs";
+import { parseLFCalendar, parseAIAICalendar } from "./calendars.mjs";
 
 const ROOT = new URL("../", import.meta.url);
 
 async function collectDiscovery(source, window, getText) {
+  if (["lf-ai-calendar", "aiai-calendar"].includes(source.type)) {
+    const html = await getText(source.url);
+    const parser = source.type === "lf-ai-calendar" ? parseLFCalendar : parseAIAICalendar;
+    const events = parser(html, source).filter((event) => inWindow(event, window));
+    return [{ events, check: {
+      name: source.name, url: source.url, status: "ok",
+      detail: `${events.length} matching US entries before deduplication; ${source.type === "lf-ai-calendar" ? "calendar-reported dates require organizer verification" : "organizer calendar dates and supported US cities"}`,
+    } }];
+  }
   if (source.type === "developers-events") {
     const records = JSON.parse(await getText(source.url));
     const events = parseDevelopersFeed(records, source).filter((event) => inWindow(event, window));
@@ -176,6 +186,15 @@ export async function collect(config, { asOf = new Date().toISOString().slice(0,
   });
   const events = ticketResults.map((result) => result.event);
   checks.push(...ticketResults.map((result) => result.check).filter(Boolean));
+  const discoveryCoverage = config.discovery.map((source) => {
+    const contributes = (event) => event.sources.some((url) => source.url ? httpUrl(url) === httpUrl(source.url) : url.startsWith(source.rawBaseUrl));
+    return {
+      name: source.name, url: source.url ?? source.rawBaseUrl,
+      events: events.filter(contributes).length,
+      exclusive: events.filter((event) => contributes(event) && !config.discovery.some((other) =>
+        other !== source && event.sources.some((url) => other.url ? httpUrl(url) === httpUrl(other.url) : url.startsWith(other.rawBaseUrl)))).length,
+    };
+  });
   if (!events.length) throw new Error("No matching events found; refusing to replace the previous snapshot with an empty list");
   return {
     generatedAt,
@@ -183,6 +202,7 @@ export async function collect(config, { asOf = new Date().toISOString().slice(0,
     events,
     watchlist: watchResults.map((result) => result.source),
     checks,
+    discoveryCoverage,
   };
 }
 

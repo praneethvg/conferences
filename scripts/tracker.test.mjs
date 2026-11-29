@@ -411,6 +411,19 @@ test("cross-feed duplicates merge provenance across city formatting and official
   assert.ok(merged[0].sources.includes(developersSource.url));
 });
 
+test("official evidence reconciles overlapping calendar date ranges with a visible audit trail", () => {
+  const official = parseOfficial(officialRecord, event.url);
+  const merged = deduplicate([{ ...event, start: "2026-11-02" }, official]);
+  assert.equal(merged.length, 1);
+  assert.equal(merged[0].start, official.start);
+  assert.equal(merged[0].evidence, "Official structured data");
+  assert.deepEqual(merged[0].reportedRanges, ["2026-11-02 - 2026-11-05", "2026-11-03 - 2026-11-05"]);
+  assert.equal(deduplicate([event, { ...event, start: "2026-11-02" }]).length, 2);
+  assert.equal(deduplicate([official, { ...event, start: "2026-12-02", end: "2026-12-05" }]).length, 2);
+  const expandedName = { ...event, name: "AI Summit 2026 (Annual Conference on AI)" };
+  assert.equal(deduplicate([event, expandedName]).length, 1);
+});
+
 test("same-site colocated events, different cities/states and ambiguous matches stay distinct", () => {
   assert.equal(deduplicate([event, { ...event, name: "AI Summit Workshop" }]).length, 2);
   assert.equal(deduplicate([event, { ...event, name: "ProductWorld" }]).length, 2);
@@ -562,6 +575,42 @@ test("collection unions both feeds and official sources, retaining each source U
   const markdown = renderMarkdown(snapshot);
   assert.match(markdown, /CC BY-NC 4\.0/);
   assert.match(markdown, /Noncommercial use only/);
+});
+
+test("new calendars merge with existing feeds, preserve provenance and expose incremental coverage", async () => {
+  const lf = { type: "lf-ai-calendar", name: "LF AI calendar", url: "https://calendar.example/ai" };
+  const aiai = { type: "aiai-calendar", name: "AIAI", url: "https://organizer.example/" };
+  const chapter = {
+    city: "Austin", title: { en: "Agentic AI Summit" }, slug: "austin", timezone: "America/Chicago",
+    dateFrom: Date.UTC(2027, 1, 24, 6), dateTo: Date.UTC(2027, 1, 24, 6),
+  };
+  const fixture = fixtures({
+    [lf.url]: ld({ "@type": "ItemList", itemListElement: [
+      { "@type": "ListItem", item: { ...officialRecord, url: event.url } },
+    ] }),
+    [aiai.url]: `<script>window.eventData = ${JSON.stringify({
+      template: { templateSchema: { calendars: [{ data: { events: [chapter] } }] } },
+    })};</script>`,
+    "https://organizer.example/location/austin": "<p>Upcoming summit</p>",
+  });
+  const snapshot = await collect({ ...config, discovery: [...config.discovery, lf, aiai] }, {
+    ...options, getText: fixture.getText,
+  });
+  assert.equal(snapshot.events.length, 3);
+  assert.ok(snapshot.events[0].sources.includes(lf.url));
+  const regional = snapshot.events.find((entry) => entry.name === "Agentic AI Summit Austin");
+  assert.equal(regional.evidence, "Official page evidence");
+  assert.equal(regional.start, "2027-02-24");
+  const counts = snapshot.discoveryCoverage.find((entry) => entry.name === "AIAI");
+  assert.equal(counts.events, 1);
+  assert.equal(counts.exclusive, 1);
+  assert.equal(snapshot.discoveryCoverage.find((entry) => entry.name === "LF AI calendar").exclusive, 0);
+  assert.match(renderMarkdown(snapshot), /## Discovery coverage/);
+  assert.equal(fixture.calls.get(event.url), 1);
+  const broken = fixtures({ [lf.url]: "<p>Changed calendar schema</p>" });
+  await assert.rejects(collect({ ...config, discovery: [...config.discovery, lf] }, {
+    ...options, getText: broken.getText,
+  }), /no structured Event/);
 });
 
 test("collection reads ticket offers and follows pricing links without conflating date evidence", async () => {
