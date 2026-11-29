@@ -805,6 +805,8 @@ test("Markdown contains required fields, both topic groups, evidence, and refres
   for (const text of ["2026-10-17T12:00:00.000Z", "2027-10-17", "## Upcoming events", "## Official watchlist", "## Refresh health", "Official structured data", "Official page evidence", "not officially confirmed", "NOTICE"]) assert.ok(markdown.includes(text), text);
   for (const topic of TOPICS) assert.ok(markdown.includes(topic));
   assert.equal(markdown.split("\n").filter((line) => /^\| \d{4}-\d{2}-\d{2}/.test(line)).length, snapshot.events.length);
+  assert.match(markdown, /Also browse \[VDURA's AI & HPC events calendar\]\(https:\/\/www\.vdura\.com\/events\/\).*not imported here\.\n\n\| Dates \|/);
+  assert.ok(markdown.includes("Refresh daily or on demand"));
 });
 
 test("untrusted event metadata cannot inject Markdown columns, links, or HTML", () => {

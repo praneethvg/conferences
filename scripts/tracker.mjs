@@ -528,6 +528,8 @@ export function renderMarkdown(snapshot) {
     "",
     "Ticket prices are separately checked against official pages, not inferred from feed dates. Listed offers can span ticket types; eligibility, taxes and availability may vary. \"Not found\" does not mean free. Follow the price or registration link for current terms.",
     "",
+    "Also browse [VDURA's AI & HPC events calendar](https://www.vdura.com/events/) for additional events. Its listings are not imported here.",
+    "",
     "| Dates | Conference / official site | US location | Topics | Price | Registration | Date evidence |",
     "| --- | --- | --- | --- | --- | --- | --- |",
     ...events.map((event) => {
@@ -584,7 +586,7 @@ export function renderMarkdown(snapshot) {
     "- Official verification: matching Schema.org Event data or a narrowly scoped, tested official-page adapter. Missing or ambiguous evidence stays unverified.",
     "- US in-person and hybrid events only; virtual-only events and confirmed cancelled/postponed events are excluded.",
     "- Public feeds are not exhaustive and can contain errors. Conferences absent from the feed or without supported official metadata can be missed. Add sources or adapters to improve coverage.",
-    "- Refresh weekly or on demand using GitHub Actions; see [README](./README.md). Scheduled GitHub runs can be delayed. If a workflow fails, the last successful snapshot remains here: check its timestamp and the Actions tab.",
+    "- Refresh daily or on demand using GitHub Actions; see [README](./README.md). Scheduled GitHub runs can be delayed. If a workflow fails, the last successful snapshot remains here: check its timestamp and the Actions tab.",
     "",
   ];
   return lines.join("\n");

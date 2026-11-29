@@ -6,7 +6,7 @@ No dashboard, database, paid API, API key, or third-party Node packages are requ
 
 ## Refresh in GitHub
 
-The **Refresh conferences** workflow runs on Mondays at **13:15 UTC**.
+The **Refresh conferences** workflow runs **every day at 13:15 UTC**.
 
 For an immediate refresh:
 
@@ -60,7 +60,7 @@ For the same named event and official URL, overlapping date ranges can be reconc
 
 **Discovery coverage** counts final merged events attributable to each configured discovery source, including rows supported by more than one source. "Only discovery source" counts rows absent from other discovery feeds; it does not imply the official watchlist also missed them. These counts help assess complementary coverage rather than raw input size.
 
-**VDURA is not ingested.** Its [terms of use](https://www.vdura.com/terms-of-use/) prohibit redistribution without written permission. Permission is needed before adapting that calendar into the public output. Tentative/unannounced listings must not be promoted to confirmed dates merely to improve coverage counts.
+**VDURA is not ingested.** A direct link to [VDURA's AI & HPC events calendar](https://www.vdura.com/events/) appears immediately above the conference table for readers to browse separately. Its [terms of use](https://www.vdura.com/terms-of-use/) prohibit redistribution without written permission. Permission is needed before adapting that calendar into the public output. Tentative/unannounced listings must not be promoted to confirmed dates merely to improve coverage counts.
 
 ### Prices and registration
 
