@@ -1,29 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T21:20:29.798Z",
+  "generatedAt": "2026-12-01T03:54:46.502Z",
   "events": [
-    {
-      "name": "KubeAuto Day Las Vegas",
-      "start": "2026-11-29",
-      "end": "2026-11-29",
-      "city": "Las Vegas, NV",
-      "country": "US",
-      "url": "https://kubeauto.day/las-vegas",
-      "topics": [
-        "Cloud / Kubernetes"
-      ],
-      "evidence": "Feed only",
-      "sources": [
-        "https://developers.events/all-events.json"
-      ],
-      "stale": false,
-      "lastVerifiedAt": null,
-      "price": null,
-      "registrationUrl": "https://luma.com/lvztjrnr?tk=yJQvGr",
-      "registrationLabel": "Register",
-      "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
-    },
     {
       "name": "AI Dev NYC 2026",
       "start": "2026-11-30",
@@ -44,7 +22,7 @@
       "registrationUrl": "https://ai-dev.deeplearning.ai/#tickets",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "AWS re:Invent 2026",
@@ -68,7 +46,7 @@
       "alternateCities": [],
       "reportedRanges": [],
       "stale": false,
-      "lastVerifiedAt": "2026-11-29T21:20:29.798Z",
+      "lastVerifiedAt": "2026-12-01T03:54:46.502Z",
       "price": {
         "label": "USD 2,499 (full pass)",
         "url": "https://aws.amazon.com/events/reinvent/pricing/"
@@ -76,7 +54,7 @@
       "registrationUrl": "https://registration.awsevents.com/flow/awsevents/reinvent2026/reg?trk=40f55b05-e86c-4e4a-86ba-8e7373183e4f",
       "registrationLabel": "Register",
       "pricingUrl": "https://aws.amazon.com/events/reinvent/pricing/",
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "Agentic AI Foundation ( AAIF ) December Talks",
@@ -98,7 +76,30 @@
       "registrationUrl": null,
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
+    },
+    {
+      "name": "ODSC AI NYC 2026",
+      "start": "2026-12-02",
+      "end": "2026-12-03",
+      "city": "New York, NY",
+      "country": "US",
+      "url": "https://odsc.ai/",
+      "topics": [
+        "AI",
+        "Data infrastructure"
+      ],
+      "evidence": "Official page evidence",
+      "sources": [
+        "https://odsc.ai/"
+      ],
+      "stale": false,
+      "lastVerifiedAt": "2026-12-01T03:54:46.502Z",
+      "price": null,
+      "registrationUrl": "https://odsc.ai/east#register",
+      "registrationLabel": "Register",
+      "pricingUrl": null,
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "ODSC AI NYC 2026: AI for Work Summit",
@@ -126,7 +127,7 @@
       "registrationUrl": "https://summit.ai/#passes",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "Day of Data and AI - Houston",
@@ -149,7 +150,7 @@
       "registrationUrl": "https://www.eventbrite.com/e/day-of-data-and-ai-houston-tickets-1992652825241?aff=oddtdtcreator",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "Colorado Applied Machine Learning Mini Conference 2026",
@@ -172,7 +173,7 @@
       "registrationUrl": null,
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "DistrictCon",
@@ -194,7 +195,7 @@
       "registrationUrl": "https://www.districtcon.org/tickets",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "The AI Summit New York",
@@ -214,12 +215,12 @@
         "https://newyork.theaisummit.com/"
       ],
       "stale": false,
-      "lastVerifiedAt": "2026-11-29T21:20:29.798Z",
+      "lastVerifiedAt": "2026-12-01T03:54:46.502Z",
       "price": null,
       "registrationUrl": null,
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "AI Infra Summit 6",
@@ -238,12 +239,12 @@
         "https://aiinfra.live/"
       ],
       "stale": false,
-      "lastVerifiedAt": "2026-11-29T21:20:29.798Z",
+      "lastVerifiedAt": "2026-12-01T03:54:46.502Z",
       "price": null,
       "registrationUrl": "https://luma.com/aiinfra6",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "NeurIPS Atlanta satellite 2026",
@@ -259,13 +260,13 @@
       "sources": [
         "https://neurips.cc/"
       ],
-      "stale": true,
-      "lastVerifiedAt": "2026-11-29T04:06:43.255Z",
+      "stale": false,
+      "lastVerifiedAt": "2026-12-01T03:54:46.502Z",
       "price": null,
       "registrationUrl": "https://neurips.cc/Register/view-registration",
       "registrationLabel": "Register",
       "pricingUrl": "https://neurips.cc/Conferences/2026/Pricing",
-      "ticketCheckedAt": "2026-11-29T04:06:43.255Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "KCD Florida",
@@ -287,7 +288,7 @@
       "registrationUrl": null,
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "QCon AI New York 2026",
@@ -306,7 +307,7 @@
         "https://newyork.qcon.ai/"
       ],
       "stale": false,
-      "lastVerifiedAt": "2026-11-29T21:20:29.798Z",
+      "lastVerifiedAt": "2026-12-01T03:54:46.502Z",
       "price": {
         "label": "USD 1,790 (listed offers; types vary)",
         "url": "https://newyork.qcon.ai/"
@@ -314,7 +315,7 @@
       "registrationUrl": "https://newyork.qcon.ai/registration/event/newyork2026",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "WACV 2027 (IEEE/CVF Winter Conference on Applications of Computer Vision)",
@@ -336,8 +337,7 @@
       "registrationUrl": "https://wacv.thecvf.com/Conferences/2027/Pricing2",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T04:06:43.255Z",
-      "ticketsStale": true
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "Upstream 2027",
@@ -356,7 +356,7 @@
         "https://upstream.snowxa.com/"
       ],
       "stale": false,
-      "lastVerifiedAt": "2026-11-29T21:20:29.798Z",
+      "lastVerifiedAt": "2026-12-01T03:54:46.502Z",
       "price": {
         "label": "USD 75 - USD 1,000 (listed offers; types vary)",
         "url": "https://upstream.snowxa.com/"
@@ -364,7 +364,7 @@
       "registrationUrl": "https://gomry.com/l/tK49GeM",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "AlohAI",
@@ -386,7 +386,7 @@
       "registrationUrl": null,
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "Agentic AI Summit Washington",
@@ -409,12 +409,12 @@
       "alternateCities": [],
       "reportedRanges": [],
       "stale": false,
-      "lastVerifiedAt": "2026-11-29T21:20:29.798Z",
+      "lastVerifiedAt": "2026-12-01T03:54:46.502Z",
       "price": null,
       "registrationUrl": "https://world.aiacceleratorinstitute.com/location/washington/register",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "OCP Tech Day @ Digital Infrastructure World",
@@ -431,12 +431,12 @@
         "https://www.opencompute.org/events/"
       ],
       "stale": false,
-      "lastVerifiedAt": "2026-11-29T21:20:29.798Z",
+      "lastVerifiedAt": "2026-12-01T03:54:46.502Z",
       "price": null,
       "registrationUrl": "https://digitalinfrastructure.world/?utm_source=Partner&utm_medium=OCP&utm_campaign=Nov19Newsletter",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "Daytona Compute",
@@ -466,7 +466,7 @@
       "registrationUrl": "https://luma.com/daytona-compute",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "AI DevWorld 2027",
@@ -566,7 +566,7 @@
       "registrationUrl": "https://www.dynatrace.com/perform/#performReg",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "Code Remix Summit",
@@ -588,7 +588,7 @@
       "registrationUrl": "https://coderemix.ai/ai-software-factory/register",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "FAST '27: 25th USENIX Conference on File and Storage Technologies",
@@ -605,12 +605,12 @@
         "https://www.usenix.org/conferences"
       ],
       "stale": false,
-      "lastVerifiedAt": "2026-11-29T21:20:29.798Z",
+      "lastVerifiedAt": "2026-12-01T03:54:46.502Z",
       "price": null,
       "registrationUrl": null,
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "Agentic AI Summit Austin",
@@ -633,12 +633,12 @@
       "alternateCities": [],
       "reportedRanges": [],
       "stale": false,
-      "lastVerifiedAt": "2026-11-29T21:20:29.798Z",
+      "lastVerifiedAt": "2026-12-01T03:54:46.502Z",
       "price": null,
       "registrationUrl": "https://world.aiacceleratorinstitute.com/location/agenticaiaustin/register",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "Chief AI Officer Summit Austin",
@@ -655,12 +655,12 @@
         "https://world.aiacceleratorinstitute.com/"
       ],
       "stale": false,
-      "lastVerifiedAt": "2026-11-29T21:20:29.798Z",
+      "lastVerifiedAt": "2026-12-01T03:54:46.502Z",
       "price": null,
       "registrationUrl": "https://world.aiacceleratorinstitute.com/location/caioaustin/register",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "PlatformCon Live Day San Francisco",
@@ -683,7 +683,7 @@
       "registrationUrl": "https://lu.ma/event/evt-J0XAVPbZXWQcpbL",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "AI Agents Summit 2027",
@@ -701,7 +701,7 @@
         "https://aiagentssummit.com/"
       ],
       "stale": false,
-      "lastVerifiedAt": "2026-11-29T21:20:29.798Z",
+      "lastVerifiedAt": "2026-12-01T03:54:46.502Z",
       "price": {
         "label": "USD 299 - USD 999 (listed offers; types vary)",
         "url": "https://aiagentssummit.com/"
@@ -709,7 +709,7 @@
       "registrationUrl": "https://aiagentssummit.com/#register",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "HumanX 2027",
@@ -731,7 +731,7 @@
       "registrationUrl": "https://www.humanx.co/us/register",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "FABCON 2027 & SQLCON 2027 - SESSIONS",
@@ -754,7 +754,7 @@
       "registrationUrl": "https://fabriccon.com/tickets",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "FABCON 2027 & SQLCON 2027 - WORKSHOPS",
@@ -777,7 +777,7 @@
       "registrationUrl": "https://fabriccon.com/tickets",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "Gartner Data & Analytics Summit 2027",
@@ -813,12 +813,12 @@
         "https://datatuneconf.com/"
       ],
       "stale": false,
-      "lastVerifiedAt": "2026-11-29T21:20:29.798Z",
+      "lastVerifiedAt": "2026-12-01T03:54:46.502Z",
       "price": null,
-      "registrationUrl": null,
+      "registrationUrl": "https://datatuneconf.com/tickets.html#buy",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "NVIDIA GTC 2027",
@@ -845,35 +845,34 @@
         "2027-03-15 - 2027-03-18"
       ],
       "stale": false,
-      "lastVerifiedAt": "2026-11-29T21:20:29.798Z",
+      "lastVerifiedAt": "2026-12-01T03:54:46.502Z",
       "price": null,
       "registrationUrl": null,
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "AI Context New York 2027",
       "start": "2027-03-16",
-      "end": "2027-03-16",
+      "end": "2027-03-17",
       "city": "New York, NY",
       "country": "US",
       "url": "https://www.aicontextseries.com/new-york",
       "topics": [
         "AI"
       ],
-      "evidence": "Official structured data",
+      "evidence": "Feed only",
       "sources": [
-        "https://developers.events/all-events.json",
-        "https://www.aicontextseries.com/new-york"
+        "https://developers.events/all-events.json"
       ],
       "stale": false,
-      "lastVerifiedAt": "2026-11-29T21:20:29.798Z",
+      "lastVerifiedAt": null,
       "price": null,
       "registrationUrl": null,
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "Agentic AI in Financial Services Summit New York",
@@ -890,12 +889,12 @@
         "https://world.aiacceleratorinstitute.com/"
       ],
       "stale": false,
-      "lastVerifiedAt": "2026-11-29T21:20:29.798Z",
+      "lastVerifiedAt": "2026-12-01T03:54:46.502Z",
       "price": null,
       "registrationUrl": "https://world.aiacceleratorinstitute.com/location/agenticfinance/register",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "Agentic AI in Healthcare Summit New York",
@@ -912,12 +911,12 @@
         "https://world.aiacceleratorinstitute.com/"
       ],
       "stale": false,
-      "lastVerifiedAt": "2026-11-29T21:20:29.798Z",
+      "lastVerifiedAt": "2026-12-01T03:54:46.502Z",
       "price": null,
       "registrationUrl": "https://world.aiacceleratorinstitute.com/location/agentichealthcare/register",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "Day of Data - Richmond 2027",
@@ -939,7 +938,7 @@
       "registrationUrl": null,
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "CypherCon 10 (2027)",
@@ -958,10 +957,10 @@
       "stale": false,
       "lastVerifiedAt": null,
       "price": null,
-      "registrationUrl": null,
+      "registrationUrl": "https://register.cyphercon.com/tickets",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "Interrupt 2027: The Agent Conference by LangChain",
@@ -983,7 +982,7 @@
       "registrationUrl": "https://interrupt.langchain.com/#tickets",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "AI Summit North America 2027 (formerly AI Agent & Copilot Summit)",
@@ -1005,7 +1004,7 @@
       "registrationUrl": "https://aisummitna.com/2027-registration/",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "Optimized AI Conference 2027",
@@ -1027,7 +1026,7 @@
       "registrationUrl": "https://www.oaiconference.com/registration",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "SCaLE",
@@ -1049,7 +1048,7 @@
       "registrationUrl": "https://register.socallinuxexpo.org/reg23",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "DevOpsDay LA",
@@ -1071,7 +1070,7 @@
       "registrationUrl": null,
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "DevOpsDays Los Angeles 2027",
@@ -1093,7 +1092,7 @@
       "registrationUrl": null,
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "SREcon27 Americas",
@@ -1110,12 +1109,12 @@
         "https://www.usenix.org/conferences"
       ],
       "stale": false,
-      "lastVerifiedAt": "2026-11-29T21:20:29.798Z",
+      "lastVerifiedAt": "2026-12-01T03:54:46.502Z",
       "price": null,
       "registrationUrl": null,
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "Analytics and Data Summit 2027",
@@ -1137,7 +1136,7 @@
       "registrationUrl": null,
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "Google Cloud Next 2027",
@@ -1160,7 +1159,7 @@
       "registrationUrl": "https://www.googlecloudevents.com/flow/googlecloud/next27/vegas/page/tickets",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "Agentic AI Summit San Jose",
@@ -1183,12 +1182,12 @@
       "alternateCities": [],
       "reportedRanges": [],
       "stale": false,
-      "lastVerifiedAt": "2026-11-29T21:20:29.798Z",
+      "lastVerifiedAt": "2026-12-01T03:54:46.502Z",
       "price": null,
       "registrationUrl": "https://world.aiacceleratorinstitute.com/location/agenticaisiliconvalley/register",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "Chief AI Officer Summit San Jose",
@@ -1205,12 +1204,12 @@
         "https://world.aiacceleratorinstitute.com/"
       ],
       "stale": false,
-      "lastVerifiedAt": "2026-11-29T21:20:29.798Z",
+      "lastVerifiedAt": "2026-12-01T03:54:46.502Z",
       "price": null,
       "registrationUrl": "https://world.aiacceleratorinstitute.com/location/caiosiliconvalley/register",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "Generative AI Summit San Jose",
@@ -1227,12 +1226,12 @@
         "https://world.aiacceleratorinstitute.com/"
       ],
       "stale": false,
-      "lastVerifiedAt": "2026-11-29T21:20:29.798Z",
+      "lastVerifiedAt": "2026-12-01T03:54:46.502Z",
       "price": null,
       "registrationUrl": "https://world.aiacceleratorinstitute.com/location/siliconvalley/register",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "Arc of AI 2027",
@@ -1254,7 +1253,7 @@
       "registrationUrl": null,
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "Confidential Computing Summit",
@@ -1273,12 +1272,12 @@
         "https://events.linuxfoundation.org/confidential-computing-summit/"
       ],
       "stale": false,
-      "lastVerifiedAt": "2026-11-29T21:20:29.798Z",
+      "lastVerifiedAt": "2026-12-01T03:54:46.502Z",
       "price": null,
       "registrationUrl": "https://events.linuxfoundation.org/confidential-computing-summit/register/",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "DevOpsDays Atlanta 2027",
@@ -1301,7 +1300,7 @@
       "registrationUrl": null,
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "KCD Texas 2027",
@@ -1336,12 +1335,12 @@
         "https://ai.engineer/miami/2027"
       ],
       "stale": false,
-      "lastVerifiedAt": "2026-11-29T21:20:29.798Z",
+      "lastVerifiedAt": "2026-12-01T03:54:46.502Z",
       "price": null,
       "registrationUrl": "https://tickets.joinshowup.io/event/ai-engineer-miami-2027-rm02b8",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "ICLR 2027 (International Conference on Learning Representations)",
@@ -1358,7 +1357,12 @@
         "https://events.linuxfoundation.org/calendar/ai-conferences/"
       ],
       "stale": false,
-      "lastVerifiedAt": null
+      "lastVerifiedAt": null,
+      "price": null,
+      "registrationUrl": null,
+      "registrationLabel": "Register",
+      "pricingUrl": "https://iclr.cc/Conferences/2027/Pricing",
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "DevOpsDays Raleigh 2027",
@@ -1381,7 +1385,7 @@
       "registrationUrl": null,
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "GrafanaCON 2027",
@@ -1403,7 +1407,7 @@
       "registrationUrl": null,
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "Reuters Momentum AI New York 2027",
@@ -1443,7 +1447,7 @@
       "registrationUrl": "https://events.linuxfoundation.org/agntcon-mcpcon-north-america/register/",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "AGNTCon + MCPCon North America: The AI Agents Conference",
@@ -1461,12 +1465,12 @@
         "https://events.linuxfoundation.org/agntcon-mcpcon-north-america/"
       ],
       "stale": false,
-      "lastVerifiedAt": "2026-11-29T21:20:29.798Z",
+      "lastVerifiedAt": "2026-12-01T03:54:46.502Z",
       "price": null,
       "registrationUrl": "https://events.linuxfoundation.org/agntcon-mcpcon-north-america/register/",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "MinuteCon",
@@ -1489,7 +1493,7 @@
       "registrationUrl": null,
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "Enterprise AI Summit",
@@ -1518,7 +1522,7 @@
       "registrationUrl": "https://events.itrevolution.com/2027-portland/register/",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "ODSC AI East 2027",
@@ -1537,10 +1541,10 @@
       "stale": false,
       "lastVerifiedAt": null,
       "price": null,
-      "registrationUrl": null,
+      "registrationUrl": "https://share.hsforms.com/1I3NZov4zSxGADL5wuYnfwg13zdw",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "EmTech AI 2027",
@@ -1562,7 +1566,7 @@
       "registrationUrl": "https://event.technologyreview.com/emtech-ai-2027/join-us",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "NSDI '27: 24th USENIX Symposium on Networked Systems Design and Implementation",
@@ -1579,12 +1583,12 @@
         "https://www.usenix.org/conferences"
       ],
       "stale": false,
-      "lastVerifiedAt": "2026-11-29T21:20:29.798Z",
+      "lastVerifiedAt": "2026-12-01T03:54:46.502Z",
       "price": null,
       "registrationUrl": null,
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "Percona Live Bay Area 2027",
@@ -1606,7 +1610,7 @@
       "registrationUrl": "http://perconalive.com/registration/",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "Agentic AI Summit Chicago",
@@ -1629,12 +1633,12 @@
       "alternateCities": [],
       "reportedRanges": [],
       "stale": false,
-      "lastVerifiedAt": "2026-11-29T21:20:29.798Z",
+      "lastVerifiedAt": "2026-12-01T03:54:46.502Z",
       "price": null,
       "registrationUrl": "https://world.aiacceleratorinstitute.com/location/agenticaichicago/register",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "Day of Data 2027",
@@ -1657,7 +1661,7 @@
       "registrationUrl": null,
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "Agent Conference 2027",
@@ -1675,12 +1679,12 @@
         "https://www.agentconference.com/"
       ],
       "stale": false,
-      "lastVerifiedAt": "2026-11-29T21:20:29.798Z",
+      "lastVerifiedAt": "2026-12-01T03:54:46.502Z",
       "price": null,
       "registrationUrl": "https://tickets.agentconference.com/agentconf2027/buy-tickets",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "Devopsdays Baltimore",
@@ -1702,7 +1706,7 @@
       "registrationUrl": null,
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "DevOpsDays Nashville 2027",
@@ -1721,12 +1725,12 @@
         "https://dodnashville.com/"
       ],
       "stale": false,
-      "lastVerifiedAt": "2026-11-29T21:20:29.798Z",
+      "lastVerifiedAt": "2026-12-01T03:54:46.502Z",
       "price": null,
       "registrationUrl": null,
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "AI+ Expo 2027",
@@ -1748,7 +1752,7 @@
       "registrationUrl": null,
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "Data Center World",
@@ -1766,12 +1770,12 @@
         "https://datacenterworld.com/"
       ],
       "stale": false,
-      "lastVerifiedAt": "2026-11-29T21:20:29.798Z",
+      "lastVerifiedAt": "2026-12-01T03:54:46.502Z",
       "price": null,
       "registrationUrl": "https://datacenterworld.informaconnect.com/2027/registrations/Attendee",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "DevOpsCon San Diego 2027",
@@ -1790,7 +1794,7 @@
         "https://devopscon.io/san-diego"
       ],
       "stale": false,
-      "lastVerifiedAt": "2026-11-29T21:20:29.798Z",
+      "lastVerifiedAt": "2026-12-01T03:54:46.502Z",
       "price": {
         "label": "USD 488 - USD 1,449 (listed offers; types vary)",
         "url": "https://devopscon.io/san-diego"
@@ -1798,7 +1802,7 @@
       "registrationUrl": "https://devopscon.io/san-diego/tickets-sd/",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "NAACL 2027",
@@ -1820,7 +1824,7 @@
       "registrationUrl": "https://2027.naacl.org/registration/",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "Agentic AI Summit New York",
@@ -1843,12 +1847,12 @@
       "alternateCities": [],
       "reportedRanges": [],
       "stale": false,
-      "lastVerifiedAt": "2026-11-29T21:20:29.798Z",
+      "lastVerifiedAt": "2026-12-01T03:54:46.502Z",
       "price": null,
       "registrationUrl": "https://world.aiacceleratorinstitute.com/location/agenticainewyork/register",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "Chief AI Officer Summit New York",
@@ -1865,12 +1869,12 @@
         "https://world.aiacceleratorinstitute.com/"
       ],
       "stale": false,
-      "lastVerifiedAt": "2026-11-29T21:20:29.798Z",
+      "lastVerifiedAt": "2026-12-01T03:54:46.502Z",
       "price": null,
       "registrationUrl": "https://world.aiacceleratorinstitute.com/location/caionewyork/register",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "Generative AI Summit New York",
@@ -1887,12 +1891,12 @@
         "https://world.aiacceleratorinstitute.com/"
       ],
       "stale": false,
-      "lastVerifiedAt": "2026-11-29T21:20:29.798Z",
+      "lastVerifiedAt": "2026-12-01T03:54:46.502Z",
       "price": null,
       "registrationUrl": "https://world.aiacceleratorinstitute.com/location/newyork/register",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "AI Con USA",
@@ -1924,7 +1928,7 @@
       "registrationUrl": "https://aiconusa.techwell.com/pricing-packages",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "Snowflake Summit 27",
@@ -1964,7 +1968,7 @@
       "registrationUrl": "https://www.eventzilla.net/e/pg-data-2026-2138653735",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "AI & Big Data Expo North America 2027 (TechEx North America)",
@@ -1984,10 +1988,10 @@
       "stale": false,
       "lastVerifiedAt": null,
       "price": null,
-      "registrationUrl": null,
+      "registrationUrl": "https://www.ai-expo.net/northamerica/tickets/",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "Data Centre North America",
@@ -2013,10 +2017,10 @@
       "stale": false,
       "lastVerifiedAt": null,
       "price": null,
-      "registrationUrl": null,
+      "registrationUrl": "https://datacentrecongress.com/northamerica/registration/",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "CVPR 2027",
@@ -2032,13 +2036,13 @@
       "sources": [
         "https://cvpr.thecvf.com/"
       ],
-      "stale": true,
-      "lastVerifiedAt": "2026-11-29T04:06:43.255Z",
+      "stale": false,
+      "lastVerifiedAt": "2026-12-01T03:54:46.502Z",
       "price": null,
       "registrationUrl": null,
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T04:06:43.255Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "CVPR 2027 (IEEE/CVF Conference on Computer Vision and Pattern Recognition)",
@@ -2055,7 +2059,12 @@
         "https://events.linuxfoundation.org/calendar/ai-conferences/"
       ],
       "stale": false,
-      "lastVerifiedAt": null
+      "lastVerifiedAt": null,
+      "price": null,
+      "registrationUrl": null,
+      "registrationLabel": "Register",
+      "pricingUrl": null,
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "Data + AI Summit 2027",
@@ -2078,7 +2087,7 @@
       "registrationUrl": null,
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "MLSys 2027 (Tenth Annual Conference on Machine Learning and Systems)",
@@ -2096,7 +2105,12 @@
         "https://events.linuxfoundation.org/calendar/ai-conferences/"
       ],
       "stale": false,
-      "lastVerifiedAt": null
+      "lastVerifiedAt": null,
+      "price": null,
+      "registrationUrl": null,
+      "registrationLabel": "Register",
+      "pricingUrl": null,
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "ICAPS 2027 (37th International Conference on Automated Planning and Scheduling)",
@@ -2118,7 +2132,7 @@
       "registrationUrl": null,
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "AI Engineer World's Fair 2027",
@@ -2142,12 +2156,12 @@
       "alternateCities": [],
       "reportedRanges": [],
       "stale": false,
-      "lastVerifiedAt": "2026-11-29T21:20:29.798Z",
+      "lastVerifiedAt": "2026-12-01T03:54:46.502Z",
       "price": null,
       "registrationUrl": null,
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "OSDI '27: 21st USENIX Symposium on Operating Systems Design and Implementation",
@@ -2164,12 +2178,12 @@
         "https://www.usenix.org/conferences"
       ],
       "stale": false,
-      "lastVerifiedAt": "2026-11-29T21:20:29.798Z",
+      "lastVerifiedAt": "2026-12-01T03:54:46.502Z",
       "price": null,
       "registrationUrl": null,
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "QCon AI Boston 2027",
@@ -2189,7 +2203,7 @@
         "https://boston.qcon.ai/"
       ],
       "stale": false,
-      "lastVerifiedAt": "2026-11-29T21:20:29.798Z",
+      "lastVerifiedAt": "2026-12-01T03:54:46.502Z",
       "price": {
         "label": "USD 1,095 (listed offers; types vary)",
         "url": "https://boston.qcon.ai/"
@@ -2197,7 +2211,7 @@
       "registrationUrl": "https://boston.qcon.ai/registration/event/boston2027",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "SIGIR 2027 (50th International ACM SIGIR Conference)",
@@ -2219,7 +2233,7 @@
       "registrationUrl": null,
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "KDD 2027 (33rd ACM SIGKDD Conference on Knowledge Discovery and Data Mining)",
@@ -2242,7 +2256,7 @@
       "registrationUrl": null,
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "Ai4 2027",
@@ -2265,7 +2279,7 @@
       "registrationUrl": "https://ai4.com/register/",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "Visual Studio Live! & Artificial Intelligence Live! 2027",
@@ -2305,7 +2319,7 @@
       "registrationUrl": null,
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "Agentic AI Summit 2027 (Berkeley RDI)",
@@ -2327,7 +2341,7 @@
       "registrationUrl": null,
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "RecSys 2027 (21st ACM Conference on Recommender Systems)",
@@ -2349,7 +2363,7 @@
       "registrationUrl": null,
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "Agentic AI Summit Los Angeles",
@@ -2372,12 +2386,12 @@
       "alternateCities": [],
       "reportedRanges": [],
       "stale": false,
-      "lastVerifiedAt": "2026-11-29T21:20:29.798Z",
+      "lastVerifiedAt": "2026-12-01T03:54:46.502Z",
       "price": null,
       "registrationUrl": "https://world.aiacceleratorinstitute.com/location/agenticailosangeles/register",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "Generative AI Summit Los Angeles",
@@ -2394,12 +2408,12 @@
         "https://world.aiacceleratorinstitute.com/"
       ],
       "stale": false,
-      "lastVerifiedAt": "2026-11-29T21:20:29.798Z",
+      "lastVerifiedAt": "2026-12-01T03:54:46.502Z",
       "price": null,
       "registrationUrl": "https://world.aiacceleratorinstitute.com/location/losangeles/register",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "AI Infra Summit 10X 2027",
@@ -2424,7 +2438,7 @@
       "registrationUrl": null,
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "2027 OCP Global Summit",
@@ -2441,12 +2455,12 @@
         "https://www.opencompute.org/events/"
       ],
       "stale": false,
-      "lastVerifiedAt": "2026-11-29T21:20:29.798Z",
+      "lastVerifiedAt": "2026-12-01T03:54:46.502Z",
       "price": null,
       "registrationUrl": "https://www.opencompute.org/events/ocp-summit/2027-ocp-global-summit/registration/",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "PyTorch Conference 2027",
@@ -2466,12 +2480,12 @@
         "https://events.linuxfoundation.org/pytorch-conference-2027/"
       ],
       "stale": false,
-      "lastVerifiedAt": "2026-11-29T21:20:29.798Z",
+      "lastVerifiedAt": "2026-12-01T03:54:46.502Z",
       "price": null,
       "registrationUrl": null,
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "Agentic AI Summit Boston",
@@ -2488,12 +2502,12 @@
         "https://world.aiacceleratorinstitute.com/"
       ],
       "stale": false,
-      "lastVerifiedAt": "2026-11-29T21:20:29.798Z",
+      "lastVerifiedAt": "2026-12-01T03:54:46.502Z",
       "price": null,
       "registrationUrl": "https://world.aiacceleratorinstitute.com/location/agenticaiboston/register",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "Chief AI Officer Summit Boston",
@@ -2510,12 +2524,12 @@
         "https://world.aiacceleratorinstitute.com/"
       ],
       "stale": false,
-      "lastVerifiedAt": "2026-11-29T21:20:29.798Z",
+      "lastVerifiedAt": "2026-12-01T03:54:46.502Z",
       "price": null,
       "registrationUrl": "https://world.aiacceleratorinstitute.com/location/caioboston/register",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "Generative AI Summit Boston",
@@ -2532,12 +2546,12 @@
         "https://world.aiacceleratorinstitute.com/"
       ],
       "stale": false,
-      "lastVerifiedAt": "2026-11-29T21:20:29.798Z",
+      "lastVerifiedAt": "2026-12-01T03:54:46.502Z",
       "price": null,
       "registrationUrl": "https://world.aiacceleratorinstitute.com/location/boston/register",
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "AGNTSummit New York City",
@@ -2557,12 +2571,12 @@
         "https://events.linuxfoundation.org/agntsummit-new-york-city/"
       ],
       "stale": false,
-      "lastVerifiedAt": "2026-11-29T21:20:29.798Z",
+      "lastVerifiedAt": "2026-12-01T03:54:46.502Z",
       "price": null,
       "registrationUrl": null,
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     },
     {
       "name": "KubeCon + CloudNativeCon North America 2027",
@@ -2580,12 +2594,12 @@
         "https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america-2027/"
       ],
       "stale": false,
-      "lastVerifiedAt": "2026-11-29T21:20:29.798Z",
+      "lastVerifiedAt": "2026-12-01T03:54:46.502Z",
       "price": null,
       "registrationUrl": null,
       "registrationLabel": "Register",
       "pricingUrl": null,
-      "ticketCheckedAt": "2026-11-29T21:20:29.798Z"
+      "ticketCheckedAt": "2026-12-01T03:54:46.502Z"
     }
   ]
 }
