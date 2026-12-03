@@ -1,19 +1,19 @@
 # US AI and infrastructure conferences
 
-Last refreshed: **2026-12-02T11:50:53.922Z**. Window: **2026-12-02 <= event start < 2027-12-02 (UTC)**; ongoing events are also included.
+Last refreshed: **2026-12-03T15:54:57.148Z**. Window: **2026-12-03 <= event start < 2027-12-03 (UTC)**; ongoing events are also included.
 
-**112 events** | **47 with current official date evidence** | **65 feed-only** | **0 retained from unavailable sources** | **94 source checks needing attention**
+**116 events** | **49 with current official date evidence** | **67 feed-only** | **0 retained from unavailable sources** | **96 source checks needing attention**
 
-Ticket coverage: **7 prices found** | **65 registration/application links found** (including any explicitly stale entries below).
+Ticket coverage: **8 prices found** | **67 registration/application links found** (including any explicitly stale entries below).
 
 AI and infrastructure receive equal priority: neither has a quota or ranking advantage. Events can belong to multiple topics.
 
 | Topic | Events |
 | --- | ---: |
-| AI | 76 |
+| AI | 78 |
 | AI infrastructure | 12 |
-| Cloud / Kubernetes | 20 |
-| DevOps / SRE | 16 |
+| Cloud / Kubernetes | 21 |
+| DevOps / SRE | 17 |
 | Data infrastructure | 30 |
 
 ## Upcoming events
@@ -28,8 +28,8 @@ Also browse [VDURA's AI & HPC events calendar](https://www.vdura.com/events/) fo
 | --- | --- | --- | --- | --- | --- | --- |
 | 2026-11-30 - 2026-12-04 (ongoing) | [AWS re:Invent 2026](<https://aws.amazon.com/events/reinvent/>) | Las Vegas, NV | AI, Cloud / Kubernetes | [USD 2,499 (full pass)](<https://aws.amazon.com/events/reinvent/pricing/>) | [Register](<https://registration.awsevents.com/flow/awsevents/reinvent2026/reg?trk=40f55b05-e86c-4e4a-86ba-8e7373183e4f>) | Official page evidence; [source 1](<https://aws.amazon.com/events/reinvent/>), [source 2](<https://events.linuxfoundation.org/calendar/ai-conferences/>) |
 | 2026-12-01 - 2026-12-15 (ongoing) | [Agentic AI Foundation ( AAIF ) December Talks](<https://luma.com/aaif-seattle>) | Washington, DC | AI | Not found | Not found | Feed only; [source 1](<https://developers.events/all-events.json>) |
-| 2026-12-02 - 2026-12-03 | [ODSC AI NYC 2026](<https://odsc.ai/>) | New York, NY | AI, Data infrastructure | Not found | Not found | Official page evidence; [source 1](<https://odsc.ai/>) |
-| 2026-12-02 - 2026-12-03 | [ODSC AI NYC 2026: AI for Work Summit](<https://summit.ai/>) | New York, NY | AI | Not found | [Register](<https://summit.ai/#passes>) | Feed only; [source 1](<https://developers.events/all-events.json>), [source 2](<https://events.linuxfoundation.org/calendar/ai-conferences/>) |
+| 2026-12-02 - 2026-12-03 (ongoing) | [ODSC AI NYC 2026](<https://odsc.ai/>) | New York, NY | AI, Data infrastructure | Not found | Not found | Official page evidence; [source 1](<https://odsc.ai/>) |
+| 2026-12-02 - 2026-12-03 (ongoing) | [ODSC AI NYC 2026: AI for Work Summit](<https://summit.ai/>) | New York, NY | AI | Not found | [Register](<https://summit.ai/#passes>) | Feed only; [source 1](<https://developers.events/all-events.json>), [source 2](<https://events.linuxfoundation.org/calendar/ai-conferences/>) |
 | 2026-12-04 - 2026-12-05 | [Day of Data and AI - Houston](<https://dayofdata.org/2026-12-05-dayofdata1162/>) | Houston, TX | AI, Data infrastructure | Not found | [Register](<https://www.eventbrite.com/e/day-of-data-and-ai-houston-tickets-1992652825241?aff=oddtdtcreator>) | Feed only; [source 1](<https://developers.events/all-events.json>) |
 | 2026-12-05 | [Colorado Applied Machine Learning Mini Conference 2026](<https://amlcoftherockies.org/conferences/mini-conference>) | Denver, CO | AI, Data infrastructure | Not found | Not found | Feed only; [source 1](<https://developers.events/all-events.json>) |
 | 2026-12-06 - 2026-12-07 | [DistrictCon](<https://www.districtcon.org/>) | Washington, DC | Data infrastructure | Not found | [Register](<https://www.districtcon.org/tickets>) | Feed only; [source 1](<https://developers.events/all-events.json>) |
@@ -44,10 +44,12 @@ Also browse [VDURA's AI & HPC events calendar](https://www.vdura.com/events/) fo
 | 2027-01-28 | [Agentic AI Summit Washington](<https://world.aiacceleratorinstitute.com/location/washington>) | Washington, DC | AI | Not found | [Register](<https://world.aiacceleratorinstitute.com/location/washington/register>) | Official page evidence; [source 1](<https://events.linuxfoundation.org/calendar/ai-conferences/>), [source 2](<https://world.aiacceleratorinstitute.com/>) |
 | 2027-02-02 - 2027-02-04 | [OCP Tech Day @ Digital Infrastructure World](<https://www.opencompute.org/events/ocp-tech-day/digital-infrastructure-world/>) | San Jose, CA | AI infrastructure | Not found | [Register](<https://digitalinfrastructure.world/?utm_source=Partner&utm_medium=OCP&utm_campaign=Nov19Newsletter>) | Official page evidence; [source 1](<https://www.opencompute.org/events/>) |
 | 2027-02-03 - 2027-02-04 | [Daytona Compute](<https://compute.daytona.io/>) | San Francisco, CA | AI, Cloud / Kubernetes, Data infrastructure | Not found | [Register](<https://luma.com/daytona-compute>) | Feed only; [source 1](<https://developers.events/all-events.json>), [source 2](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2027/data.json>) |
+| 2027-02-08 - 2027-02-09 | [x402 {payload} North America](<https://events.linuxfoundation.org/x402-payload-north-america/>) | San Francisco, CA | AI | Not found | [Register](<https://events.linuxfoundation.org/x402-payload-north-america/register/>) | Official structured data; [source 1](<https://events.linuxfoundation.org/calendar/ai-conferences/>), [source 2](<https://events.linuxfoundation.org/x402-payload-north-america/>) |
 | 2027-02-09 - 2027-02-11 | [AI DevWorld 2027](<https://aidevworld.com/>) | Santa Clara, CA | AI | [USD 1,535 - USD 2,195 (listed offers; types vary)](<https://aidevworld.com/>) (stale; checked 2026-11-29T04:05:57.961Z) | [Register](<https://aidevworld.com/tickets/>) (stale; checked 2026-11-29T04:05:57.961Z) | Feed only; [source 1](<https://developers.events/all-events.json>), [source 2](<https://events.linuxfoundation.org/calendar/ai-conferences/>) |
 | 2027-02-09 - 2027-02-11 | [OpsWorld 2027](<https://www.developerweek.com/ai-devworld/>) | Santa Clara, CA | DevOps / SRE | Not found | [Register](<https://www.developerweek.com/register/>) (stale; checked 2026-11-29T04:05:57.961Z) | Feed only; [source 1](<https://developers.events/all-events.json>) |
 | 2027-02-09 - 2027-02-11 | [ProductWorld 2027](<https://www.developerweek.com/ai-devworld/>) | Santa Clara, CA | AI | Not found | [Register](<https://www.developerweek.com/register/>) (stale; checked 2026-11-29T04:05:57.961Z) | Feed only; [source 1](<https://developers.events/all-events.json>) |
 | 2027-02-16 - 2027-02-18 | [Dynatrace Perform 2027](<https://www.dynatrace.com/perform/>) | Las Vegas, NV | Cloud / Kubernetes | Not found | [Register](<https://www.dynatrace.com/perform/#performReg>) | Feed only; [source 1](<https://developers.events/all-events.json>) |
+| 2027-02-22 - 2027-02-24 | [AI Software Factory Summit](<https://moderne.ai/ai-software-factory/>) | Hollywood, FL | AI | [USD 1,300 (listed offers; types vary)](<https://moderne.ai/ai-software-factory/>) | [Register](<https://moderne.ai/ai-software-factory/register>) | Official structured data; [source 1](<https://developers.events/all-events.json>), [source 2](<https://moderne.ai/ai-software-factory/>) |
 | 2027-02-22 - 2027-02-24 | [Code Remix Summit](<https://coderemix.ai/>) | Miami, FL | AI | Not found | [Register](<https://coderemix.ai/ai-software-factory/register>) | Feed only; [source 1](<https://developers.events/all-events.json>) |
 | 2027-02-23 - 2027-02-25 | [FAST '27: 25th USENIX Conference on File and Storage Technologies](<https://www.usenix.org/conference/fast27>) | Renton, WA | Data infrastructure | Not found | Not found | Official page evidence; [source 1](<https://www.usenix.org/conferences>) |
 | 2027-02-24 | [Agentic AI Summit Austin](<https://world.aiacceleratorinstitute.com/location/agenticaiaustin>) | Austin, TX | AI | Not found | [Register](<https://world.aiacceleratorinstitute.com/location/agenticaiaustin/register>) | Official page evidence; [source 1](<https://events.linuxfoundation.org/calendar/ai-conferences/>), [source 2](<https://world.aiacceleratorinstitute.com/>) |
@@ -55,6 +57,7 @@ Also browse [VDURA's AI & HPC events calendar](https://www.vdura.com/events/) fo
 | 2027-02-24 | [PlatformCon Live Day San Francisco](<https://sanfrancisco.platformcon.com/>) | San Francisco, CA | Cloud / Kubernetes, DevOps / SRE | Not found | [Register](<https://lu.ma/event/evt-J0XAVPbZXWQcpbL>) | Feed only; [source 1](<https://developers.events/all-events.json>) |
 | 2027-03-04 - 2027-03-05 | [AI Agents Summit 2027](<https://aiagentssummit.com/>) | Las Vegas, NV | AI | [USD 299 - USD 999 (listed offers; types vary)](<https://aiagentssummit.com/>) | [Register](<https://aiagentssummit.com/#register>) | Official structured data; [source 1](<https://events.linuxfoundation.org/calendar/ai-conferences/>), [source 2](<https://aiagentssummit.com/>) |
 | 2027-03-07 - 2027-03-10 | [HumanX 2027](<https://www.humanx.co/>) | Las Vegas | AI | Not found | [Register](<https://www.humanx.co/us/register>) | Feed only; [source 1](<https://events.linuxfoundation.org/calendar/ai-conferences/>) |
+| 2027-03-08 | [AWS Women's Community Summit](<https://awsbayarea.com/community-day/2027-womens-summit/>) | San Francisco, CA | Cloud / Kubernetes | Not found | Not found | Feed only; [source 1](<https://developers.events/all-events.json>) |
 | 2027-03-08 - 2027-03-12 | [FABCON 2027 &amp; SQLCON 2027 - SESSIONS](<https://fabriccon.com/>) | Atlanta, GA | Cloud / Kubernetes, Data infrastructure | Not found | [Register](<https://fabriccon.com/tickets>) | Feed only; [source 1](<https://developers.events/all-events.json>) |
 | 2027-03-08 - 2027-03-12 | [FABCON 2027 &amp; SQLCON 2027 - WORKSHOPS](<https://fabriccon.com/>) | Atlanta, GA | Cloud / Kubernetes, Data infrastructure | Not found | [Register](<https://fabriccon.com/tickets>) | Feed only; [source 1](<https://developers.events/all-events.json>) |
 | 2027-03-08 - 2027-03-10 | [Gartner Data &amp; Analytics Summit 2027](<https://www.gartner.com/en/conferences/na/data-analytics-us>) | Orlando | AI, Data infrastructure | Not found | Not found | Feed only; [source 1](<https://events.linuxfoundation.org/calendar/ai-conferences/>) |
@@ -131,6 +134,7 @@ Also browse [VDURA's AI & HPC events calendar](https://www.vdura.com/events/) fo
 | 2027-08-25 | [Agentic AI Summit Los Angeles](<https://world.aiacceleratorinstitute.com/location/agenticailosangeles>) | Los Angeles, CA | AI | Not found | [Register](<https://world.aiacceleratorinstitute.com/location/agenticailosangeles/register>) | Official page evidence; [source 1](<https://events.linuxfoundation.org/calendar/ai-conferences/>), [source 2](<https://world.aiacceleratorinstitute.com/>) |
 | 2027-08-25 | [Generative AI Summit Los Angeles](<https://world.aiacceleratorinstitute.com/location/losangeles>) | Los Angeles, CA | AI | Not found | [Register](<https://world.aiacceleratorinstitute.com/location/losangeles/register>) | Official page evidence; [source 1](<https://world.aiacceleratorinstitute.com/>) |
 | 2027-08-30 - 2027-09-02 | [AI Infra Summit 10X 2027](<https://www.ai-infra-summit.com/>) | San Jose | AI, AI infrastructure, Cloud / Kubernetes, Data infrastructure | Not found | Not found | Feed only; [source 1](<https://events.linuxfoundation.org/calendar/ai-conferences/>) |
+| 2027-09-07 - 2027-09-08 | [Devopsdays Portland](<https://devopsdays.org/events/2027-portland-or>) | Portland, OR | DevOps / SRE | Not found | Not found | Feed only; [source 1](<https://developers.events/all-events.json>) |
 | 2027-10-04 - 2027-10-07 | [2027 OCP Global Summit](<https://www.opencompute.org/events/ocp-summit/2027-ocp-global-summit/>) | San Francisco, CA | AI infrastructure | Not found | [Register](<https://www.opencompute.org/events/ocp-summit/2027-ocp-global-summit/registration/>) | Official page evidence; [source 1](<https://www.opencompute.org/events/>) |
 | 2027-10-06 - 2027-10-07 | [PyTorch Conference 2027](<https://events.linuxfoundation.org/pytorch-conference-2027/>) | San Jose, CA | AI, AI infrastructure | Not found | Not found | Official structured data; [source 1](<https://developers.events/all-events.json>), [source 2](<https://events.linuxfoundation.org/calendar/ai-conferences/>), [source 3](<https://events.linuxfoundation.org/pytorch-conference-2027/>) |
 | 2027-10-28 | [Agentic AI Summit Boston](<https://world.aiacceleratorinstitute.com/location/agenticaiboston>) | Boston, MA | AI | Not found | [Register](<https://world.aiacceleratorinstitute.com/location/agenticaiboston/register>) | Official page evidence; [source 1](<https://world.aiacceleratorinstitute.com/>) |
@@ -146,8 +150,8 @@ Counts below are after US/date filtering and merging. Events can appear in multi
 | Discovery source | Events in final list | Only discovery source |
 | --- | ---: | ---: |
 | [confs.tech](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/>) | 7 | 3 |
-| [developers.events](<https://developers.events/all-events.json>) | 48 | 39 |
-| [Linux Foundation AI calendar](<https://events.linuxfoundation.org/calendar/ai-conferences/>) | 46 | 34 |
+| [developers.events](<https://developers.events/all-events.json>) | 51 | 42 |
+| [Linux Foundation AI calendar](<https://events.linuxfoundation.org/calendar/ai-conferences/>) | 47 | 35 |
 | [AI Accelerator Institute](<https://world.aiacceleratorinstitute.com/>) | 17 | 11 |
 
 ## Official watchlist
@@ -212,8 +216,8 @@ Discovery failures stop the refresh before replacing this file. Official-page fa
 | [confs.tech 2027/python](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2027/python.json>) | ok | 0 matching US entries before deduplication |
 | [confs.tech 2027/cpp](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2027/cpp.json>) | limited | Topic/year file not published (HTTP 404); this part of discovery is unavailable |
 | [confs.tech 2027/performance](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2027/performance.json>) | limited | Topic/year file not published (HTTP 404); this part of discovery is unavailable |
-| [developers.events](<https://developers.events/all-events.json>) | ok | 6949 records read; 48 matching US entries before deduplication |
-| [Linux Foundation AI calendar](<https://events.linuxfoundation.org/calendar/ai-conferences/>) | ok | 46 matching US entries before deduplication; calendar-reported dates require organizer verification |
+| [developers.events](<https://developers.events/all-events.json>) | ok | 6973 records read; 51 matching US entries before deduplication |
+| [Linux Foundation AI calendar](<https://events.linuxfoundation.org/calendar/ai-conferences/>) | ok | 47 matching US entries before deduplication; calendar-reported dates require organizer verification |
 | [AI Accelerator Institute](<https://world.aiacceleratorinstitute.com/>) | ok | 17 matching US entries before deduplication; organizer calendar dates and supported US cities |
 | [Meta @Scale](<https://atscaleconference.com/>) | limited | No supported upcoming US date evidence; not confirmation that dates are unannounced |
 | [NVIDIA GTC](<https://www.nvidia.com/gtc/>) | ok | 1 upcoming US event(s) with official evidence |
@@ -258,16 +262,19 @@ Discovery failures stop the refresh before replacing this file. Official-page fa
 | [AlohAI](<https://alohaiconf.com/>) | limited | No unambiguous matching official Event data; dates remain feed-only |
 | [Agentic AI Summit Washington](<https://world.aiacceleratorinstitute.com/location/washington>) | ok | Official event dates and US venue checked |
 | [Daytona Compute](<https://compute.daytona.io/>) | limited | No unambiguous matching official Event data; dates remain feed-only |
+| [x402 {payload} North America](<https://events.linuxfoundation.org/x402-payload-north-america/>) | ok | Official event dates and US venue checked |
 | [AI DevWorld 2027](<https://aidevworld.com/>) | unavailable | HTTP 403 for https://aidevworld.com/ |
 | [OpsWorld 2027](<https://www.developerweek.com/ai-devworld/>) | unavailable | HTTP 403 for https://www.developerweek.com/ai-devworld/ |
 | [ProductWorld 2027](<https://www.developerweek.com/ai-devworld/>) | unavailable | HTTP 403 for https://www.developerweek.com/ai-devworld/ |
 | [Dynatrace Perform 2027](<https://www.dynatrace.com/perform/>) | limited | No unambiguous matching official Event data; dates remain feed-only |
+| [AI Software Factory Summit](<https://moderne.ai/ai-software-factory/>) | ok | Official event dates and US venue checked |
 | [Code Remix Summit](<https://coderemix.ai/>) | limited | No unambiguous matching official Event data; dates remain feed-only |
 | [Agentic AI Summit Austin](<https://world.aiacceleratorinstitute.com/location/agenticaiaustin>) | ok | Official event dates and US venue checked |
 | [Chief AI Officer Summit Austin](<https://world.aiacceleratorinstitute.com/location/caioaustin>) | ok | Official event dates and US venue checked |
 | [PlatformCon Live Day San Francisco](<https://sanfrancisco.platformcon.com/>) | limited | No unambiguous matching official Event data; dates remain feed-only |
 | [AI Agents Summit 2027](<https://aiagentssummit.com/>) | ok | Official event dates and US venue checked |
 | [HumanX 2027](<https://www.humanx.co/>) | limited | No unambiguous matching official Event data; dates remain feed-only |
+| [AWS Women's Community Summit](<https://awsbayarea.com/community-day/2027-womens-summit/>) | limited | No unambiguous matching official Event data; dates remain feed-only |
 | [FABCON 2027 &amp; SQLCON 2027 - SESSIONS](<https://fabriccon.com/>) | warning | No unambiguous matching official Event data; dates remain feed-only; Invalid JSON-LD: Expected ',' or '}' after property value in JSON at position 2016 (line 51 column 22) |
 | [FABCON 2027 &amp; SQLCON 2027 - WORKSHOPS](<https://fabriccon.com/>) | warning | No unambiguous matching official Event data; dates remain feed-only; Invalid JSON-LD: Expected ',' or '}' after property value in JSON at position 2016 (line 51 column 22) |
 | [Gartner Data &amp; Analytics Summit 2027](<https://www.gartner.com/en/conferences/na/data-analytics-us>) | unavailable | HTTP 403 for https://www.gartner.com/en/conferences/na/data-analytics-us |
@@ -330,7 +337,7 @@ Discovery failures stop the refresh before replacing this file. Official-page fa
 | [AI Engineer World’s Fair 2027](<https://www.ai.engineer/worldsfair/2027>) | ok | Official event dates and US venue checked |
 | [QCon AI Boston 2027](<https://boston.qcon.ai/>) | ok | Official event dates and US venue checked |
 | [SIGIR 2027 (50th International ACM SIGIR Conference)](<https://sigir2027.org/>) | limited | No unambiguous matching official Event data; dates remain feed-only |
-| [KDD 2027 (33rd ACM SIGKDD Conference on Knowledge Discovery and Data Mining)](<https://kdd2027.kdd.org/>) | unavailable | HTTP 403 for https://kdd2027.kdd.org/ |
+| [KDD 2027 (33rd ACM SIGKDD Conference on Knowledge Discovery and Data Mining)](<https://kdd2027.kdd.org/>) | limited | No unambiguous matching official Event data; dates remain feed-only |
 | [Ai4 2027](<https://ai4.com/>) | limited | No unambiguous matching official Event data; dates remain feed-only |
 | [Visual Studio Live! &amp; Artificial Intelligence Live! 2027](<https://vslive.com/events/microsofthq-2027/home.aspx>) | unavailable | HTTP 403 for https://vslive.com/events/microsofthq-2027/home.aspx |
 | [Devopsdays Chicago](<https://devopsdays.org/events/2027-chicago>) | limited | No unambiguous matching official Event data; dates remain feed-only |
@@ -339,6 +346,7 @@ Discovery failures stop the refresh before replacing this file. Official-page fa
 | [Agentic AI Summit Los Angeles](<https://world.aiacceleratorinstitute.com/location/agenticailosangeles>) | ok | Official event dates and US venue checked |
 | [Generative AI Summit Los Angeles](<https://world.aiacceleratorinstitute.com/location/losangeles>) | ok | Official event dates and US venue checked |
 | [AI Infra Summit 10X 2027](<https://www.ai-infra-summit.com/>) | limited | No unambiguous matching official Event data; dates remain feed-only |
+| [Devopsdays Portland](<https://devopsdays.org/events/2027-portland-or>) | limited | No unambiguous matching official Event data; dates remain feed-only |
 | [PyTorch Conference 2027](<https://events.linuxfoundation.org/pytorch-conference-2027/>) | ok | Official event dates and US venue checked |
 | [Agentic AI Summit Boston](<https://world.aiacceleratorinstitute.com/location/agenticaiboston>) | ok | Official event dates and US venue checked |
 | [Chief AI Officer Summit Boston](<https://world.aiacceleratorinstitute.com/location/caioboston>) | ok | Official event dates and US venue checked |
