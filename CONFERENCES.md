@@ -1,8 +1,8 @@
 # US AI and infrastructure conferences
 
-Last refreshed: **2026-12-10T04:13:39.750Z**. Window: **2026-12-10 <= event start < 2027-12-10 (UTC)**; ongoing events are also included.
+Last refreshed: **2026-12-11T06:38:38.463Z**. Window: **2026-12-11 <= event start < 2027-12-11 (UTC)**; ongoing events are also included.
 
-**116 events** | **48 with current official date evidence** | **68 feed-only** | **0 retained from unavailable sources** | **98 source checks needing attention**
+**115 events** | **47 with current official date evidence** | **68 feed-only** | **0 retained from unavailable sources** | **98 source checks needing attention**
 
 Ticket coverage: **9 prices found** | **67 registration/application links found** (including any explicitly stale entries below).
 
@@ -10,11 +10,11 @@ AI and infrastructure receive equal priority: neither has a quota or ranking adv
 
 | Topic | Events |
 | --- | ---: |
-| AI | 78 |
+| AI | 77 |
 | AI infrastructure | 11 |
 | Cloud / Kubernetes | 21 |
 | DevOps / SRE | 17 |
-| Data infrastructure | 29 |
+| Data infrastructure | 28 |
 
 ## Upcoming events
 
@@ -27,7 +27,6 @@ Also browse [VDURA's AI & HPC events calendar](https://www.vdura.com/events/) fo
 | Dates | Conference / official site | US location | Topics | Price | Registration | Date evidence |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2026-12-01 - 2026-12-15 (ongoing) | [Agentic AI Foundation ( AAIF ) December Talks](<https://luma.com/aaif-seattle>) | Washington, DC | AI | Not found | Not found | Feed only; [source 1](<https://developers.events/all-events.json>) |
-| 2026-12-08 - 2026-12-10 (ongoing) | [The AI Summit New York](<https://newyork.theaisummit.com/>) | New York, NY | AI, Data infrastructure | Not found | Not found | Official structured data; [source 1](<https://developers.events/all-events.json>), [source 2](<https://events.linuxfoundation.org/calendar/ai-conferences/>), [source 3](<https://newyork.theaisummit.com/>) |
 | 2026-12-09 - 2026-12-13 (ongoing) | [NeurIPS Atlanta satellite 2026](<https://neurips.cc/>) | Atlanta, GA | AI | Not found; [check pricing](<https://neurips.cc/Conferences/2026/Pricing>) | [Register](<https://neurips.cc/Register/view-registration>) | Official page evidence; [source 1](<https://neurips.cc/>) |
 | 2026-12-11 | [KCD Florida](<https://community2.cncf.io/events/details/cncf-kcd-florida-presents-kcd-florida-2026-miami/>) | Miami, FL | Cloud / Kubernetes | Not found | Not found | Feed only; [source 1](<https://developers.events/all-events.json>) |
 | 2026-12-15 - 2026-12-16 | [QCon AI New York 2026](<https://newyork.qcon.ai/>) | Jersey City, NJ | AI, AI infrastructure | [USD 1,875 (listed offers; types vary)](<https://newyork.qcon.ai/>) | [Register](<https://newyork.qcon.ai/registration/event/newyork2026>) | Official structured data; [source 1](<https://events.linuxfoundation.org/calendar/ai-conferences/>), [source 2](<https://newyork.qcon.ai/>) |
@@ -150,8 +149,8 @@ Counts below are after US/date filtering and merging. Events can appear in multi
 | Discovery source | Events in final list | Only discovery source |
 | --- | ---: | ---: |
 | [confs.tech](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/>) | 7 | 3 |
-| [developers.events](<https://developers.events/all-events.json>) | 50 | 42 |
-| [Linux Foundation AI calendar](<https://events.linuxfoundation.org/calendar/ai-conferences/>) | 46 | 36 |
+| [developers.events](<https://developers.events/all-events.json>) | 49 | 42 |
+| [Linux Foundation AI calendar](<https://events.linuxfoundation.org/calendar/ai-conferences/>) | 45 | 36 |
 | [AI Accelerator Institute](<https://world.aiacceleratorinstitute.com/>) | 18 | 13 |
 
 ## Official watchlist
@@ -216,8 +215,8 @@ Discovery failures stop the refresh before replacing this file. Official-page fa
 | [confs.tech 2027/python](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2027/python.json>) | ok | 0 matching US entries before deduplication |
 | [confs.tech 2027/cpp](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2027/cpp.json>) | limited | Topic/year file not published (HTTP 404); this part of discovery is unavailable |
 | [confs.tech 2027/performance](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2027/performance.json>) | limited | Topic/year file not published (HTTP 404); this part of discovery is unavailable |
-| [developers.events](<https://developers.events/all-events.json>) | ok | 7028 records read; 50 matching US entries before deduplication |
-| [Linux Foundation AI calendar](<https://events.linuxfoundation.org/calendar/ai-conferences/>) | ok | 46 matching US entries before deduplication; calendar-reported dates require organizer verification |
+| [developers.events](<https://developers.events/all-events.json>) | ok | 7028 records read; 49 matching US entries before deduplication |
+| [Linux Foundation AI calendar](<https://events.linuxfoundation.org/calendar/ai-conferences/>) | ok | 45 matching US entries before deduplication; calendar-reported dates require organizer verification |
 | [AI Accelerator Institute](<https://world.aiacceleratorinstitute.com/>) | ok | 18 matching US entries before deduplication; organizer calendar dates and supported US cities |
 | [Meta @Scale](<https://atscaleconference.com/>) | limited | No supported upcoming US date evidence; not confirmation that dates are unannounced |
 | [NVIDIA GTC](<https://www.nvidia.com/gtc/>) | ok | 1 upcoming US event(s) with official evidence |
@@ -248,7 +247,6 @@ Discovery failures stop the refresh before replacing this file. Official-page fa
 | [HashiConf](<https://www.hashicorp.com/conferences/hashiconf>) | unavailable | HTTP 429 for https://www.hashicorp.com/conferences/hashiconf |
 | [Open Source Summit North America](<https://events.linuxfoundation.org/open-source-summit-north-america/>) | limited | No supported upcoming US date evidence; not confirmation that dates are unannounced |
 | [Agentic AI Foundation ( AAIF ) December Talks](<https://luma.com/aaif-seattle>) | limited | No unambiguous matching official Event data; dates remain feed-only |
-| [The AI Summit New York 2026](<https://newyork.theaisummit.com/>) | ok | Official event dates and US venue checked |
 | [KCD Florida](<https://community2.cncf.io/events/details/cncf-kcd-florida-presents-kcd-florida-2026-miami/>) | limited | No unambiguous matching official Event data; dates remain feed-only |
 | [QCon AI New York 2026](<https://newyork.qcon.ai/>) | ok | Official event dates and US venue checked |
 | [WACV 2027 (IEEE/CVF Winter Conference on Applications of Computer Vision)](<https://wacv.thecvf.com/Conferences/2027>) | limited | No unambiguous matching official Event data; dates remain feed-only |
