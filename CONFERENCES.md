@@ -1,19 +1,19 @@
 # US AI and infrastructure conferences
 
-Last refreshed: **2026-12-14T04:25:42.510Z**. Window: **2026-12-14 <= event start < 2027-12-14 (UTC)**; ongoing events are also included.
+Last refreshed: **2026-12-15T10:51:54.645Z**. Window: **2026-12-15 <= event start < 2027-12-15 (UTC)**; ongoing events are also included.
 
-**114 events** | **46 with current official date evidence** | **68 feed-only** | **0 retained from unavailable sources** | **99 source checks needing attention**
+**120 events** | **52 with current official date evidence** | **68 feed-only** | **0 retained from unavailable sources** | **99 source checks needing attention**
 
-Ticket coverage: **9 prices found** | **68 registration/application links found** (including any explicitly stale entries below).
+Ticket coverage: **15 prices found** | **73 registration/application links found** (including any explicitly stale entries below).
 
 AI and infrastructure receive equal priority: neither has a quota or ranking advantage. Events can belong to multiple topics.
 
 | Topic | Events |
 | --- | ---: |
-| AI | 76 |
+| AI | 78 |
 | AI infrastructure | 11 |
-| Cloud / Kubernetes | 20 |
-| DevOps / SRE | 18 |
+| Cloud / Kubernetes | 21 |
+| DevOps / SRE | 22 |
 | Data infrastructure | 29 |
 
 ## Upcoming events
@@ -46,8 +46,11 @@ Also browse [VDURA's AI & HPC events calendar](https://www.vdura.com/events/) fo
 | 2027-02-24 | [Agentic AI Summit Austin](<https://world.aiacceleratorinstitute.com/location/agenticaiaustin>) | Austin, TX | AI | Not found | [Register](<https://world.aiacceleratorinstitute.com/location/agenticaiaustin/register>) | Official page evidence; [source 1](<https://events.linuxfoundation.org/calendar/ai-conferences/>), [source 2](<https://world.aiacceleratorinstitute.com/>) |
 | 2027-02-24 | [Chief AI Officer Summit Austin](<https://world.aiacceleratorinstitute.com/location/caioaustin>) | Austin, TX | AI | Not found | [Register](<https://world.aiacceleratorinstitute.com/location/caioaustin/register>) | Official page evidence; [source 1](<https://world.aiacceleratorinstitute.com/>) |
 | 2027-02-24 | [PlatformCon Live Day San Francisco](<https://sanfrancisco.platformcon.com/>) | San Francisco, CA | Cloud / Kubernetes, DevOps / SRE | Not found | [Register](<https://lu.ma/event/evt-J0XAVPbZXWQcpbL>) | Feed only; [source 1](<https://developers.events/all-events.json>) |
+| 2027-02-25 | [PLATFORMday NYC 2027 Q1](<https://platformday.com/2027-nyc-q1/>) | NYC | DevOps / SRE | [USD 75 - USD 149 (listed offers; types vary)](<https://platformday.com/2027-nyc-q1/>) | [Register](<https://luma.com/platformday-nyc-2027-q1>) | Official structured data; [source 1](<https://developers.events/all-events.json>), [source 2](<https://platformday.com/2027-nyc-q1/>) |
+| 2027-02-26 | [SREday NYC 2027 Q1](<https://sreday.com/2027-nyc-q1/>) | NYC | DevOps / SRE | [USD 75 - USD 149 (listed offers; types vary)](<https://sreday.com/2027-nyc-q1/>) | [Register](<https://luma.com/sreday-nyc-2027-q1>) | Official structured data; [source 1](<https://developers.events/all-events.json>), [source 2](<https://sreday.com/2027-nyc-q1/>) |
+| 2027-03-02 | [LLMday NYC 2027 Q1](<https://llmday.com/2027-nyc-q1/>) | NYC | AI | [USD 75 - USD 149 (listed offers; types vary)](<https://llmday.com/2027-nyc-q1/>) | [Register](<https://luma.com/llmday-nyc-2027-q1>) | Official structured data; [source 1](<https://developers.events/all-events.json>), [source 2](<https://llmday.com/2027-nyc-q1/>) |
 | 2027-03-04 - 2027-03-05 | [AI Agents Summit 2027](<https://aiagentssummit.com/>) | Las Vegas, NV | AI | [USD 299 - USD 999 (listed offers; types vary)](<https://aiagentssummit.com/>) | [Register](<https://aiagentssummit.com/#register>) | Official structured data; [source 1](<https://events.linuxfoundation.org/calendar/ai-conferences/>), [source 2](<https://aiagentssummit.com/>) |
-| 2027-03-07 - 2027-03-10 | [HumanX 2027](<https://www.humanx.co/>) | Las Vegas | AI | Not found | [Register](<https://www.humanx.co/us/register>) | Feed only; [source 1](<https://events.linuxfoundation.org/calendar/ai-conferences/>) |
+| 2027-03-07 - 2027-03-10 | [HumanX 2027](<https://www.humanx.co/>) | Las Vegas | AI | Not found | Not found | Feed only; [source 1](<https://events.linuxfoundation.org/calendar/ai-conferences/>) |
 | 2027-03-08 | [AWS Women's Community Summit](<https://awsbayarea.com/community-day/2027-womens-summit/>) | San Francisco, CA | Cloud / Kubernetes | Not found | Not found | Feed only; [source 1](<https://developers.events/all-events.json>) |
 | 2027-03-08 - 2027-03-12 | [FABCON 2027 &amp; SQLCON 2027 - SESSIONS](<https://fabriccon.com/>) | Atlanta, GA | Cloud / Kubernetes, Data infrastructure | Not found | [Register](<https://fabriccon.com/tickets>) | Feed only; [source 1](<https://developers.events/all-events.json>) |
 | 2027-03-08 - 2027-03-12 | [FABCON 2027 &amp; SQLCON 2027 - WORKSHOPS](<https://fabriccon.com/>) | Atlanta, GA | Cloud / Kubernetes, Data infrastructure | Not found | [Register](<https://fabriccon.com/tickets>) | Feed only; [source 1](<https://developers.events/all-events.json>) |
@@ -71,6 +74,8 @@ Also browse [VDURA's AI & HPC events calendar](https://www.vdura.com/events/) fo
 | 2027-04-15 | [Agentic AI Summit San Jose](<https://world.aiacceleratorinstitute.com/location/agenticaisiliconvalley>) | San Jose, CA | AI | Not found | [Register](<https://world.aiacceleratorinstitute.com/location/agenticaisiliconvalley/register>) | Official page evidence; [source 1](<https://events.linuxfoundation.org/calendar/ai-conferences/>), [source 2](<https://world.aiacceleratorinstitute.com/>) |
 | 2027-04-15 | [Chief AI Officer Summit San Jose](<https://world.aiacceleratorinstitute.com/location/caiosiliconvalley>) | San Jose, CA | AI | Not found | [Register](<https://world.aiacceleratorinstitute.com/location/caiosiliconvalley/register>) | Official page evidence; [source 1](<https://world.aiacceleratorinstitute.com/>) |
 | 2027-04-15 | [Generative AI Summit San Jose](<https://world.aiacceleratorinstitute.com/location/siliconvalley>) | San Jose, CA | AI | Not found | [Register](<https://world.aiacceleratorinstitute.com/location/siliconvalley/register>) | Official page evidence; [source 1](<https://world.aiacceleratorinstitute.com/>) |
+| 2027-04-15 | [PLATFORMday San Francisco 2027 Q2](<https://platformday.com/2027-san-francisco-q2/>) | San Francisco | DevOps / SRE | [USD 75 - USD 149 (listed offers; types vary)](<https://platformday.com/2027-san-francisco-q2/>) | [Register](<https://luma.com/platformday-san-francisco-2027-q2>) | Official structured data; [source 1](<https://developers.events/all-events.json>), [source 2](<https://platformday.com/2027-san-francisco-q2/>) |
+| 2027-04-16 | [SREday San Francisco 2027 Q2](<https://sreday.com/2027-san-francisco-q2/>) | San Francisco | DevOps / SRE | [USD 75 - USD 149 (listed offers; types vary)](<https://sreday.com/2027-san-francisco-q2/>) | [Register](<https://luma.com/sreday-san-francisco-2027-q2>) | Official structured data; [source 1](<https://developers.events/all-events.json>), [source 2](<https://sreday.com/2027-san-francisco-q2/>) |
 | 2027-04-18 - 2027-04-20 | [All Things AI 2027](<https://events.allthingsai.org/events/all-things-ai-2027>) | Raleigh, NC | AI | Not found | Not found | Official structured data; [source 1](<https://developers.events/all-events.json>), [source 2](<https://events.allthingsai.org/events/all-things-ai-2027>) |
 | 2027-04-19 - 2027-04-22 | [Arc of AI 2027](<https://www.arcofai.com/>) | Austin, TX | AI | Not found | Not found | Feed only; [source 1](<https://developers.events/all-events.json>) |
 | 2027-04-19 - 2027-04-20 | [Confidential Computing Summit](<https://events.linuxfoundation.org/confidential-computing-summit/>) | San Francisco, CA | AI, Data infrastructure | Not found | [Register](<https://events.linuxfoundation.org/confidential-computing-summit/register/>) | Official structured data; [source 1](<https://events.linuxfoundation.org/calendar/ai-conferences/>), [source 2](<https://events.linuxfoundation.org/confidential-computing-summit/>) |
@@ -90,7 +95,7 @@ Also browse [VDURA's AI & HPC events calendar](https://www.vdura.com/events/) fo
 | 2027-05-05 | [Women in Data Science Puget Sound 2027 Conference](<https://widspugetsound.org/>) | Washington, DC | AI, Data infrastructure | Not found | Not found | Feed only; [source 1](<https://developers.events/all-events.json>) |
 | 2027-05-10 - 2027-05-12 | [ODSC AI East 2027](<https://odsc.ai/east/>) | Boston | AI | Not found | [Register](<https://share.hsforms.com/1I3NZov4zSxGADL5wuYnfwg13zdw>) | Feed only; [source 1](<https://events.linuxfoundation.org/calendar/ai-conferences/>) |
 | 2027-05-10 - 2027-05-11 | [ODSC East 2027](<https://odsc.ai/>) | Boston, MA | AI, Data infrastructure | Not found | [Register](<https://odsc.ai/east#register>) | Official page evidence; [source 1](<https://odsc.ai/>) |
-| 2027-05-11 - 2027-05-12 | [Devopsdays Austin](<https://devopsdays.org/events/2027-austin>) | Austin, TX | DevOps / SRE | Not found | Not found | Feed only; [source 1](<https://developers.events/all-events.json>) |
+| 2027-05-11 - 2027-05-12 | [Devopsdays Austin](<https://devopsdays.org/events/2027-austin>) | Austin, TX | Cloud / Kubernetes, DevOps / SRE | Not found | Not found | Feed only; [source 1](<https://developers.events/all-events.json>) |
 | 2027-05-11 - 2027-05-13 | [EmTech AI 2027](<https://event.technologyreview.com/emtech-ai-2027/>) | Cambridge | AI | Not found | [Register](<https://event.technologyreview.com/emtech-ai-2027/join-us>) | Feed only; [source 1](<https://events.linuxfoundation.org/calendar/ai-conferences/>) |
 | 2027-05-11 - 2027-05-13 | [NSDI '27: 24th USENIX Symposium on Networked Systems Design and Implementation](<https://www.usenix.org/conference/nsdi27>) | Providence, RI | Cloud / Kubernetes | Not found | Not found | Official page evidence; [source 1](<https://www.usenix.org/conferences>) |
 | 2027-05-11 - 2027-05-13 | [Percona Live Bay Area 2027](<http://perconalive.com/>) | Mountain View, CA | Data infrastructure | Not found | [Register](<http://perconalive.com/registration/>) | Feed only; [source 1](<https://developers.events/all-events.json>) |
@@ -110,6 +115,7 @@ Also browse [VDURA's AI & HPC events calendar](https://www.vdura.com/events/) fo
 | 2027-06-03 | [Generative AI Summit New York](<https://world.aiacceleratorinstitute.com/location/newyork>) | New York, NY | AI | Not found | [Register](<https://world.aiacceleratorinstitute.com/location/newyork/register>) | Official page evidence; [source 1](<https://world.aiacceleratorinstitute.com/>) |
 | 2027-06-06 - 2027-06-11 | [AI Con USA](<https://aiconusa.techwell.com/>) | Seattle, WA | AI, DevOps / SRE, Data infrastructure | Not found | [Register](<https://aiconusa.techwell.com/pricing-packages>) | Feed only; [source 1](<https://developers.events/all-events.json>), [source 2](<https://events.linuxfoundation.org/calendar/ai-conferences/>), [source 3](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2027/data.json>), [source 4](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2027/sre.json>) |
 | 2027-06-07 - 2027-06-10 | [Snowflake Summit 27](<https://www.snowflake.com/en/summit/>) | San Francisco | AI, Data infrastructure | Not found | Not found | Feed only; [source 1](<https://events.linuxfoundation.org/calendar/ai-conferences/>) |
+| 2027-06-10 | [LLMday NYC 2027 Q2](<https://llmday.com/2027-nyc-q2/>) | NYC | AI | [USD 75 - USD 149 (listed offers; types vary)](<https://llmday.com/2027-nyc-q2/>) | [Register](<https://luma.com/llmday-nyc-2027-q2>) | Official structured data; [source 1](<https://developers.events/all-events.json>), [source 2](<https://llmday.com/2027-nyc-q2/>) |
 | 2027-06-11 - 2027-06-12 | [PG DATA 2027](<https://2027.pg-data.org/>) | Chicago, IL | Data infrastructure | Not found | [Register](<https://www.eventzilla.net/e/pg-data-2026-2138653735>) | Feed only; [source 1](<https://developers.events/all-events.json>) |
 | 2027-06-16 - 2027-06-17 | [AI &amp; Big Data Expo North America 2027 (TechEx North America)](<https://www.ai-expo.net/northamerica/>) | San Jose | AI, Data infrastructure | Not found | [Register](<https://www.ai-expo.net/northamerica/tickets/>) | Feed only; [source 1](<https://events.linuxfoundation.org/calendar/ai-conferences/>) |
 | 2027-06-16 - 2027-06-17 | [Data Centre North America](<https://datacentrecongress.com/northamerica>) | San Jose, CA | AI infrastructure, Data infrastructure | Not found | [Register](<https://datacentrecongress.com/northamerica/registration/>) | Feed only; [source 1](<https://developers.events/all-events.json>), [source 2](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2027/data.json>) |
@@ -148,7 +154,7 @@ Counts below are after US/date filtering and merging. Events can appear in multi
 | Discovery source | Events in final list | Only discovery source |
 | --- | ---: | ---: |
 | [confs.tech](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/>) | 7 | 3 |
-| [developers.events](<https://developers.events/all-events.json>) | 50 | 42 |
+| [developers.events](<https://developers.events/all-events.json>) | 56 | 48 |
 | [Linux Foundation AI calendar](<https://events.linuxfoundation.org/calendar/ai-conferences/>) | 45 | 35 |
 | [AI Accelerator Institute](<https://world.aiacceleratorinstitute.com/>) | 18 | 13 |
 
@@ -214,7 +220,7 @@ Discovery failures stop the refresh before replacing this file. Official-page fa
 | [confs.tech 2027/python](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2027/python.json>) | ok | 0 matching US entries before deduplication |
 | [confs.tech 2027/cpp](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2027/cpp.json>) | limited | Topic/year file not published (HTTP 404); this part of discovery is unavailable |
 | [confs.tech 2027/performance](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2027/performance.json>) | limited | Topic/year file not published (HTTP 404); this part of discovery is unavailable |
-| [developers.events](<https://developers.events/all-events.json>) | ok | 7064 records read; 50 matching US entries before deduplication |
+| [developers.events](<https://developers.events/all-events.json>) | ok | 7075 records read; 56 matching US entries before deduplication |
 | [Linux Foundation AI calendar](<https://events.linuxfoundation.org/calendar/ai-conferences/>) | ok | 45 matching US entries before deduplication; calendar-reported dates require organizer verification |
 | [AI Accelerator Institute](<https://world.aiacceleratorinstitute.com/>) | ok | 18 matching US entries before deduplication; organizer calendar dates and supported US cities |
 | [Meta @Scale](<https://atscaleconference.com/>) | limited | No supported upcoming US date evidence; not confirmation that dates are unannounced |
@@ -263,6 +269,9 @@ Discovery failures stop the refresh before replacing this file. Official-page fa
 | [Agentic AI Summit Austin](<https://world.aiacceleratorinstitute.com/location/agenticaiaustin>) | ok | Official event dates and US venue checked |
 | [Chief AI Officer Summit Austin](<https://world.aiacceleratorinstitute.com/location/caioaustin>) | ok | Official event dates and US venue checked |
 | [PlatformCon Live Day San Francisco](<https://sanfrancisco.platformcon.com/>) | limited | No unambiguous matching official Event data; dates remain feed-only |
+| [PLATFORMday NYC 2027 Q1](<https://platformday.com/2027-nyc-q1/>) | ok | Official event dates and US venue checked |
+| [SREday NYC 2027 Q1](<https://sreday.com/2027-nyc-q1/>) | ok | Official event dates and US venue checked |
+| [LLMday NYC 2027 Q1](<https://llmday.com/2027-nyc-q1/>) | ok | Official event dates and US venue checked |
 | [AI Agents Summit 2027](<https://aiagentssummit.com/>) | ok | Official event dates and US venue checked |
 | [HumanX 2027](<https://www.humanx.co/>) | limited | No unambiguous matching official Event data; dates remain feed-only |
 | [AWS Women's Community Summit](<https://awsbayarea.com/community-day/2027-womens-summit/>) | limited | No unambiguous matching official Event data; dates remain feed-only |
@@ -287,6 +296,8 @@ Discovery failures stop the refresh before replacing this file. Official-page fa
 | [Agentic AI Summit San Jose](<https://world.aiacceleratorinstitute.com/location/agenticaisiliconvalley>) | ok | Official event dates and US venue checked |
 | [Chief AI Officer Summit San Jose](<https://world.aiacceleratorinstitute.com/location/caiosiliconvalley>) | ok | Official event dates and US venue checked |
 | [Generative AI Summit San Jose](<https://world.aiacceleratorinstitute.com/location/siliconvalley>) | ok | Official event dates and US venue checked |
+| [PLATFORMday San Francisco 2027 Q2](<https://platformday.com/2027-san-francisco-q2/>) | ok | Official event dates and US venue checked |
+| [SREday San Francisco 2027 Q2](<https://sreday.com/2027-san-francisco-q2/>) | ok | Official event dates and US venue checked |
 | [All Things AI 2027](<https://events.allthingsai.org/events/all-things-ai-2027>) | ok | Official event dates and US venue checked |
 | [Arc of AI 2027](<https://www.arcofai.com/>) | limited | No unambiguous matching official Event data; dates remain feed-only |
 | [Confidential Computing Summit](<https://events.linuxfoundation.org/confidential-computing-summit/>) | ok | Official event dates and US venue checked |
@@ -323,6 +334,7 @@ Discovery failures stop the refresh before replacing this file. Official-page fa
 | [Generative AI Summit New York](<https://world.aiacceleratorinstitute.com/location/newyork>) | ok | Official event dates and US venue checked |
 | [AI Con USA](<https://aiconusa.techwell.com/>) | limited | No unambiguous matching official Event data; dates remain feed-only |
 | [Snowflake Summit 27](<https://www.snowflake.com/en/summit/>) | unavailable | HTTP 403 for https://www.snowflake.com/en/summit/ |
+| [LLMday NYC 2027 Q2](<https://llmday.com/2027-nyc-q2/>) | ok | Official event dates and US venue checked |
 | [PG DATA 2027](<https://2027.pg-data.org/>) | limited | No unambiguous matching official Event data; dates remain feed-only |
 | [AI &amp; Big Data Expo North America 2027 (TechEx North America)](<https://www.ai-expo.net/northamerica/>) | limited | No unambiguous matching official Event data; dates remain feed-only |
 | [Data Centre North America](<https://datacentrecongress.com/northamerica>) | limited | No unambiguous matching official Event data; dates remain feed-only |
