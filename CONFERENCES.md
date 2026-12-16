@@ -1,6 +1,6 @@
 # US AI and infrastructure conferences
 
-Last refreshed: **2026-12-16T06:36:17.411Z**. Window: **2026-12-16 <= event start < 2027-12-16 (UTC)**; ongoing events are also included.
+Last refreshed: **2026-12-16T21:46:46.329Z**. Window: **2026-12-16 <= event start < 2027-12-16 (UTC)**; ongoing events are also included.
 
 **118 events** | **50 with current official date evidence** | **68 feed-only** | **0 retained from unavailable sources** | **99 source checks needing attention**
 
@@ -218,7 +218,7 @@ Discovery failures stop the refresh before replacing this file. Official-page fa
 | [confs.tech 2027/python](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2027/python.json>) | ok | 0 matching US entries before deduplication |
 | [confs.tech 2027/cpp](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2027/cpp.json>) | limited | Topic/year file not published (HTTP 404); this part of discovery is unavailable |
 | [confs.tech 2027/performance](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2027/performance.json>) | limited | Topic/year file not published (HTTP 404); this part of discovery is unavailable |
-| [developers.events](<https://developers.events/all-events.json>) | ok | 7078 records read; 55 matching US entries before deduplication |
+| [developers.events](<https://developers.events/all-events.json>) | ok | 7081 records read; 55 matching US entries before deduplication |
 | [Linux Foundation AI calendar](<https://events.linuxfoundation.org/calendar/ai-conferences/>) | ok | 45 matching US entries before deduplication; calendar-reported dates require organizer verification |
 | [AI Accelerator Institute](<https://world.aiacceleratorinstitute.com/>) | ok | 17 matching US entries before deduplication; organizer calendar dates and supported US cities |
 | [Meta @Scale](<https://atscaleconference.com/>) | limited | No supported upcoming US date evidence; not confirmation that dates are unannounced |
