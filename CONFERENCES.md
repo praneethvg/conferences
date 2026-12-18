@@ -1,10 +1,10 @@
 # US AI and infrastructure conferences
 
-Last refreshed: **2026-12-17T18:28:14.169Z**. Window: **2026-12-17 <= event start < 2027-12-17 (UTC)**; ongoing events are also included.
+Last refreshed: **2026-12-18T18:10:07.094Z**. Window: **2026-12-18 <= event start < 2027-12-18 (UTC)**; ongoing events are also included.
 
 **122 events** | **50 with current official date evidence** | **72 feed-only** | **0 retained from unavailable sources** | **103 source checks needing attention**
 
-Ticket coverage: **15 prices found** | **77 registration/application links found** (including any explicitly stale entries below).
+Ticket coverage: **15 prices found** | **78 registration/application links found** (including any explicitly stale entries below).
 
 AI and infrastructure receive equal priority: neither has a quota or ranking advantage. Events can belong to multiple topics.
 
@@ -41,7 +41,7 @@ Also browse [VDURA's AI & HPC events calendar](https://www.vdura.com/events/) fo
 | 2027-02-19 | [KCD Florida](<https://community2.cncf.io/events/details/cncf-kcd-florida-presents-kcd-florida-2026-miami/cohost-kcd-florida/>) | Miami, FL | Cloud / Kubernetes | Not found | Not found | Feed only; [source 1](<https://developers.events/all-events.json>) |
 | 2027-02-22 - 2027-02-24 | [AI Software Factory Summit](<https://moderne.ai/ai-software-factory/>) | Hollywood, FL | AI | [USD 1,300 (listed offers; types vary)](<https://moderne.ai/ai-software-factory/>) | [Register](<https://moderne.ai/ai-software-factory/register>) | Official structured data; [source 1](<https://developers.events/all-events.json>), [source 2](<https://moderne.ai/ai-software-factory/>) |
 | 2027-02-22 - 2027-02-24 | [Code Remix Summit](<https://coderemix.ai/>) | Miami, FL | AI | Not found | [Register](<https://coderemix.ai/ai-software-factory/register>) | Feed only; [source 1](<https://developers.events/all-events.json>) |
-| 2027-02-23 - 2027-02-25 | [FAST '27: 25th USENIX Conference on File and Storage Technologies](<https://www.usenix.org/conference/fast27>) | Renton, WA | Data infrastructure | Not found | Not found | Official page evidence; [source 1](<https://www.usenix.org/conferences>) |
+| 2027-02-23 - 2027-02-25 | [FAST '27: 25th USENIX Conference on File and Storage Technologies](<https://www.usenix.org/conference/fast27>) | Renton, WA | Data infrastructure | Not found | [Register](<https://www.usenix.org/conference/309294/registration/form>) | Official page evidence; [source 1](<https://www.usenix.org/conferences>) |
 | 2027-02-24 | [Agentic AI Summit Austin](<https://world.aiacceleratorinstitute.com/location/agenticaiaustin>) | Austin, TX | AI | Not found | [Register](<https://world.aiacceleratorinstitute.com/location/agenticaiaustin/register>) | Official page evidence; [source 1](<https://events.linuxfoundation.org/calendar/ai-conferences/>), [source 2](<https://world.aiacceleratorinstitute.com/>) |
 | 2027-02-24 | [Chief AI Officer Summit Austin](<https://world.aiacceleratorinstitute.com/location/caioaustin>) | Austin, TX | AI | Not found | [Register](<https://world.aiacceleratorinstitute.com/location/caioaustin/register>) | Official page evidence; [source 1](<https://world.aiacceleratorinstitute.com/>) |
 | 2027-02-24 | [PlatformCon Live Day San Francisco](<https://sanfrancisco.platformcon.com/>) | San Francisco, CA | Cloud / Kubernetes, DevOps / SRE | Not found | [Register](<https://lu.ma/event/evt-J0XAVPbZXWQcpbL>) | Feed only; [source 1](<https://developers.events/all-events.json>) |
@@ -93,11 +93,11 @@ Also browse [VDURA's AI & HPC events calendar](https://www.vdura.com/events/) fo
 | 2027-04-30 - 2027-05-01 | [MinuteCon](<https://minutecon.org/>) | Boston, MA | Cloud / Kubernetes, DevOps / SRE | Not found | Not found | Feed only; [source 1](<https://developers.events/all-events.json>) |
 | 2027-05-05 - 2027-05-06 | [Enterprise AI Summit](<https://events.itrevolution.com/2027-portland/>) | Portland, OR | AI, Data infrastructure | Not found | [Register](<https://events.itrevolution.com/2027-portland/register/>) | Feed only; [source 1](<https://developers.events/all-events.json>), [source 2](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2027/data.json>) |
 | 2027-05-05 | [Women in Data Science Puget Sound 2027 Conference](<https://widspugetsound.org/>) | Washington, DC | AI, Data infrastructure | Not found | Not found | Feed only; [source 1](<https://developers.events/all-events.json>) |
-| 2027-05-10 - 2027-05-12 | [ODSC AI East 2027](<https://odsc.ai/east/>) | Boston | AI | Not found | [Register](<https://share.hsforms.com/1I3NZov4zSxGADL5wuYnfwg13zdw>) | Feed only; [source 1](<https://events.linuxfoundation.org/calendar/ai-conferences/>) |
-| 2027-05-10 - 2027-05-11 | [ODSC East 2027](<https://odsc.ai/>) | Boston, MA | AI, Data infrastructure | Not found | [Register](<https://odsc.ai/east#register>) | Official page evidence; [source 1](<https://odsc.ai/>) |
+| 2027-05-10 - 2027-05-12 | [ODSC AI East 2027](<https://odsc.ai/east/>) | Boston | AI | Not found | [Register](<https://odsc.ai/east#register>) | Feed only; [source 1](<https://events.linuxfoundation.org/calendar/ai-conferences/>) |
 | 2027-05-11 - 2027-05-12 | [Devopsdays Austin](<https://devopsdays.org/events/2027-austin>) | Austin, TX | Cloud / Kubernetes, DevOps / SRE | Not found | Not found | Feed only; [source 1](<https://developers.events/all-events.json>) |
 | 2027-05-11 - 2027-05-13 | [EmTech AI 2027](<https://event.technologyreview.com/emtech-ai-2027/>) | Cambridge | AI | Not found | [Register](<https://event.technologyreview.com/emtech-ai-2027/join-us>) | Feed only; [source 1](<https://events.linuxfoundation.org/calendar/ai-conferences/>) |
 | 2027-05-11 - 2027-05-13 | [NSDI '27: 24th USENIX Symposium on Networked Systems Design and Implementation](<https://www.usenix.org/conference/nsdi27>) | Providence, RI | Cloud / Kubernetes | Not found | Not found | Official page evidence; [source 1](<https://www.usenix.org/conferences>) |
+| 2027-05-11 - 2027-05-12 | [ODSC East 2027](<https://odsc.ai/>) | Boston, MA | AI, Data infrastructure | Not found | [Register](<https://odsc.ai/east#register>) | Official page evidence; [source 1](<https://odsc.ai/>) |
 | 2027-05-11 - 2027-05-13 | [Percona Live Bay Area 2027](<http://perconalive.com/>) | Mountain View, CA | Data infrastructure | Not found | [Register](<http://perconalive.com/registration/>) | Feed only; [source 1](<https://developers.events/all-events.json>) |
 | 2027-05-12 | [Agentic AI Summit Chicago 2027](<https://world.aiacceleratorinstitute.com/location/agenticaichicago>) | Chicago | AI | Not found | Not found | Feed only; [source 1](<https://events.linuxfoundation.org/calendar/ai-conferences/>) |
 | 2027-05-13 | [Agentic AI Summit Chicago](<https://world.aiacceleratorinstitute.com/location/agenticaichicago>) | Chicago, IL | AI | Not found | [Register](<https://world.aiacceleratorinstitute.com/location/agenticaichicago/register>) | Official page evidence; [source 1](<https://world.aiacceleratorinstitute.com/>) |
@@ -222,7 +222,7 @@ Discovery failures stop the refresh before replacing this file. Official-page fa
 | [confs.tech 2027/python](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2027/python.json>) | ok | 0 matching US entries before deduplication |
 | [confs.tech 2027/cpp](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2027/cpp.json>) | limited | Topic/year file not published (HTTP 404); this part of discovery is unavailable |
 | [confs.tech 2027/performance](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2027/performance.json>) | limited | Topic/year file not published (HTTP 404); this part of discovery is unavailable |
-| [developers.events](<https://developers.events/all-events.json>) | ok | 7107 records read; 59 matching US entries before deduplication |
+| [developers.events](<https://developers.events/all-events.json>) | ok | 7115 records read; 59 matching US entries before deduplication |
 | [Linux Foundation AI calendar](<https://events.linuxfoundation.org/calendar/ai-conferences/>) | ok | 44 matching US entries before deduplication; calendar-reported dates require organizer verification |
 | [AI Accelerator Institute](<https://world.aiacceleratorinstitute.com/>) | ok | 17 matching US entries before deduplication; organizer calendar dates and supported US cities |
 | [Meta @Scale](<https://atscaleconference.com/>) | limited | No supported upcoming US date evidence; not confirmation that dates are unannounced |
