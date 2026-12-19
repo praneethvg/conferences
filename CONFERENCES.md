@@ -1,6 +1,6 @@
 # US AI and infrastructure conferences
 
-Last refreshed: **2026-12-18T18:10:07.094Z**. Window: **2026-12-18 <= event start < 2027-12-18 (UTC)**; ongoing events are also included.
+Last refreshed: **2026-12-19T17:40:05.253Z**. Window: **2026-12-19 <= event start < 2027-12-19 (UTC)**; ongoing events are also included.
 
 **122 events** | **50 with current official date evidence** | **72 feed-only** | **0 retained from unavailable sources** | **103 source checks needing attention**
 
