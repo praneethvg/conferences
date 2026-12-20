@@ -1,6 +1,6 @@
 # US AI and infrastructure conferences
 
-Last refreshed: **2026-12-19T17:40:05.253Z**. Window: **2026-12-19 <= event start < 2027-12-19 (UTC)**; ongoing events are also included.
+Last refreshed: **2026-12-20T17:48:44.455Z**. Window: **2026-12-20 <= event start < 2027-12-20 (UTC)**; ongoing events are also included.
 
 **122 events** | **50 with current official date evidence** | **72 feed-only** | **0 retained from unavailable sources** | **103 source checks needing attention**
 
@@ -222,7 +222,7 @@ Discovery failures stop the refresh before replacing this file. Official-page fa
 | [confs.tech 2027/python](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2027/python.json>) | ok | 0 matching US entries before deduplication |
 | [confs.tech 2027/cpp](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2027/cpp.json>) | limited | Topic/year file not published (HTTP 404); this part of discovery is unavailable |
 | [confs.tech 2027/performance](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2027/performance.json>) | limited | Topic/year file not published (HTTP 404); this part of discovery is unavailable |
-| [developers.events](<https://developers.events/all-events.json>) | ok | 7115 records read; 59 matching US entries before deduplication |
+| [developers.events](<https://developers.events/all-events.json>) | ok | 7118 records read; 59 matching US entries before deduplication |
 | [Linux Foundation AI calendar](<https://events.linuxfoundation.org/calendar/ai-conferences/>) | ok | 44 matching US entries before deduplication; calendar-reported dates require organizer verification |
 | [AI Accelerator Institute](<https://world.aiacceleratorinstitute.com/>) | ok | 17 matching US entries before deduplication; organizer calendar dates and supported US cities |
 | [Meta @Scale](<https://atscaleconference.com/>) | limited | No supported upcoming US date evidence; not confirmation that dates are unannounced |
