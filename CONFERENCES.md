@@ -1,10 +1,10 @@
 # US AI and infrastructure conferences
 
-Last refreshed: **2026-12-20T17:48:44.455Z**. Window: **2026-12-20 <= event start < 2027-12-20 (UTC)**; ongoing events are also included.
+Last refreshed: **2026-12-21T21:41:54.911Z**. Window: **2026-12-21 <= event start < 2027-12-21 (UTC)**; ongoing events are also included.
 
 **122 events** | **50 with current official date evidence** | **72 feed-only** | **0 retained from unavailable sources** | **103 source checks needing attention**
 
-Ticket coverage: **15 prices found** | **78 registration/application links found** (including any explicitly stale entries below).
+Ticket coverage: **15 prices found** | **77 registration/application links found** (including any explicitly stale entries below).
 
 AI and infrastructure receive equal priority: neither has a quota or ranking advantage. Events can belong to multiple topics.
 
@@ -97,7 +97,7 @@ Also browse [VDURA's AI & HPC events calendar](https://www.vdura.com/events/) fo
 | 2027-05-11 - 2027-05-12 | [Devopsdays Austin](<https://devopsdays.org/events/2027-austin>) | Austin, TX | Cloud / Kubernetes, DevOps / SRE | Not found | Not found | Feed only; [source 1](<https://developers.events/all-events.json>) |
 | 2027-05-11 - 2027-05-13 | [EmTech AI 2027](<https://event.technologyreview.com/emtech-ai-2027/>) | Cambridge | AI | Not found | [Register](<https://event.technologyreview.com/emtech-ai-2027/join-us>) | Feed only; [source 1](<https://events.linuxfoundation.org/calendar/ai-conferences/>) |
 | 2027-05-11 - 2027-05-13 | [NSDI '27: 24th USENIX Symposium on Networked Systems Design and Implementation](<https://www.usenix.org/conference/nsdi27>) | Providence, RI | Cloud / Kubernetes | Not found | Not found | Official page evidence; [source 1](<https://www.usenix.org/conferences>) |
-| 2027-05-11 - 2027-05-12 | [ODSC East 2027](<https://odsc.ai/>) | Boston, MA | AI, Data infrastructure | Not found | [Register](<https://odsc.ai/east#register>) | Official page evidence; [source 1](<https://odsc.ai/>) |
+| 2027-05-11 - 2027-05-12 | [ODSC East 2027](<https://odsc.ai/>) | Boston, MA | AI, Data infrastructure | Not found | Not found | Official page evidence; [source 1](<https://odsc.ai/>) |
 | 2027-05-11 - 2027-05-13 | [Percona Live Bay Area 2027](<http://perconalive.com/>) | Mountain View, CA | Data infrastructure | Not found | [Register](<http://perconalive.com/registration/>) | Feed only; [source 1](<https://developers.events/all-events.json>) |
 | 2027-05-12 | [Agentic AI Summit Chicago 2027](<https://world.aiacceleratorinstitute.com/location/agenticaichicago>) | Chicago | AI | Not found | Not found | Feed only; [source 1](<https://events.linuxfoundation.org/calendar/ai-conferences/>) |
 | 2027-05-13 | [Agentic AI Summit Chicago](<https://world.aiacceleratorinstitute.com/location/agenticaichicago>) | Chicago, IL | AI | Not found | [Register](<https://world.aiacceleratorinstitute.com/location/agenticaichicago/register>) | Official page evidence; [source 1](<https://world.aiacceleratorinstitute.com/>) |
