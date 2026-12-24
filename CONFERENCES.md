@@ -1,10 +1,10 @@
 # US AI and infrastructure conferences
 
-Last refreshed: **2026-12-23T19:37:11.106Z**. Window: **2026-12-23 <= event start < 2027-12-23 (UTC)**; ongoing events are also included.
+Last refreshed: **2026-12-24T19:32:50.298Z**. Window: **2026-12-24 <= event start < 2027-12-24 (UTC)**; ongoing events are also included.
 
-**125 events** | **50 with current official date evidence** | **75 feed-only** | **0 retained from unavailable sources** | **106 source checks needing attention**
+**125 events** | **51 with current official date evidence** | **74 feed-only** | **0 retained from unavailable sources** | **105 source checks needing attention**
 
-Ticket coverage: **15 prices found** | **78 registration/application links found** (including any explicitly stale entries below).
+Ticket coverage: **16 prices found** | **78 registration/application links found** (including any explicitly stale entries below).
 
 AI and infrastructure receive equal priority: neither has a quota or ranking advantage. Events can belong to multiple topics.
 
@@ -63,7 +63,7 @@ Also browse [VDURA's AI & HPC events calendar](https://www.vdura.com/events/) fo
 | 2027-03-24 - 2027-03-25 | [CypherCon 10 (2027)](<https://cyphercon.com/>) | Milwaukee, WI | Data infrastructure | Not found | [Register](<https://register.cyphercon.com/tickets>) | Feed only; [source 1](<https://developers.events/all-events.json>) |
 | 2027-03-24 - 2027-03-25 | [Interrupt 2027: The Agent Conference by LangChain](<https://interrupt.langchain.com/>) | San Francisco | AI | Not found | [Register](<https://interrupt.langchain.com/#tickets>) | Feed only; [source 1](<https://events.linuxfoundation.org/calendar/ai-conferences/>) |
 | 2027-03-30 - 2027-04-01 | [AI Summit North America 2027 (formerly AI Agent &amp; Copilot Summit)](<https://aisummitna.com/>) | San Diego (Chula Vista) | AI | Not found | [Register](<https://aisummitna.com/2027-registration/>) | Feed only; [source 1](<https://events.linuxfoundation.org/calendar/ai-conferences/>) |
-| 2027-03-31 - 2027-04-01 | [Optimized AI Conference 2027](<https://www.oaiconference.com/>) | Atlanta, GA | AI | Not found | [Register](<https://www.oaiconference.com/registration>) | Feed only; [source 1](<https://developers.events/all-events.json>) |
+| 2027-03-31 - 2027-04-01 | [Optimized AI Conference 2027](<https://www.oaiconference.com/>) | Atlanta, GA | AI | [USD 125 - USD 500 (listed offers; types vary)](<https://www.oaiconference.com/>) | [Register](<https://oaiconference.com/registration>) | Official structured data; [source 1](<https://developers.events/all-events.json>), [source 2](<https://www.oaiconference.com/>) |
 | 2027-04-01 - 2027-04-04 | [SCaLE](<https://www.socallinuxexpo.org/scale/24x>) | Pasadena, CA | Cloud / Kubernetes | Not found | [Register](<https://register.socallinuxexpo.org/reg23>) | Feed only; [source 1](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2027/networking.json>) |
 | 2027-04-02 | [DevOpsDay LA](<https://devopsdays.org/events/2027-los-angeles>) | Pasadena, CA | DevOps / SRE | Not found | Not found | Feed only; [source 1](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2027/devops.json>) |
 | 2027-04-02 | [DevOpsDays Los Angeles 2027](<https://devopsdays.org/events/2027-los-angeles/welcome/>) | Los Angeles, CA | DevOps / SRE | Not found | Not found | Feed only; [source 1](<https://developers.events/all-events.json>) |
@@ -225,7 +225,7 @@ Discovery failures stop the refresh before replacing this file. Official-page fa
 | [confs.tech 2027/python](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2027/python.json>) | ok | 0 matching US entries before deduplication |
 | [confs.tech 2027/cpp](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2027/cpp.json>) | limited | Topic/year file not published (HTTP 404); this part of discovery is unavailable |
 | [confs.tech 2027/performance](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2027/performance.json>) | limited | Topic/year file not published (HTTP 404); this part of discovery is unavailable |
-| [developers.events](<https://developers.events/all-events.json>) | ok | 7172 records read; 62 matching US entries before deduplication |
+| [developers.events](<https://developers.events/all-events.json>) | ok | 7132 records read; 62 matching US entries before deduplication |
 | [Linux Foundation AI calendar](<https://events.linuxfoundation.org/calendar/ai-conferences/>) | ok | 45 matching US entries before deduplication; calendar-reported dates require organizer verification |
 | [AI Accelerator Institute](<https://world.aiacceleratorinstitute.com/>) | ok | 17 matching US entries before deduplication; organizer calendar dates and supported US cities |
 | [Meta @Scale](<https://atscaleconference.com/>) | limited | No supported upcoming US date evidence; not confirmation that dates are unannounced |
@@ -291,7 +291,7 @@ Discovery failures stop the refresh before replacing this file. Official-page fa
 | [CypherCon 10 (2027)](<https://cyphercon.com/>) | limited | No unambiguous matching official Event data; dates remain feed-only |
 | [Interrupt 2027: The Agent Conference by LangChain](<https://interrupt.langchain.com/>) | limited | No unambiguous matching official Event data; dates remain feed-only |
 | [AI Summit North America 2027 (formerly AI Agent &amp; Copilot Summit)](<https://aisummitna.com/>) | limited | No unambiguous matching official Event data; dates remain feed-only |
-| [Optimized AI Conference 2027](<https://www.oaiconference.com/>) | limited | No unambiguous matching official Event data; dates remain feed-only |
+| [Optimized AI Conference 2027](<https://www.oaiconference.com/>) | ok | Official event dates and US venue checked |
 | [SCaLE](<https://www.socallinuxexpo.org/scale/24x>) | limited | No unambiguous matching official Event data; dates remain feed-only |
 | [DevOpsDay LA](<https://devopsdays.org/events/2027-los-angeles>) | limited | No unambiguous matching official Event data; dates remain feed-only |
 | [DevOpsDays Los Angeles 2027](<https://devopsdays.org/events/2027-los-angeles/welcome/>) | limited | No unambiguous matching official Event data; dates remain feed-only |
