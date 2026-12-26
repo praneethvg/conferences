@@ -1,6 +1,6 @@
 # US AI and infrastructure conferences
 
-Last refreshed: **2026-12-25T19:20:44.239Z**. Window: **2026-12-25 <= event start < 2027-12-25 (UTC)**; ongoing events are also included.
+Last refreshed: **2026-12-26T18:08:53.690Z**. Window: **2026-12-26 <= event start < 2027-12-26 (UTC)**; ongoing events are also included.
 
 **125 events** | **51 with current official date evidence** | **74 feed-only** | **0 retained from unavailable sources** | **105 source checks needing attention**
 
@@ -48,7 +48,7 @@ Also browse [VDURA's AI & HPC events calendar](https://www.vdura.com/events/) fo
 | 2027-02-25 | [PLATFORMday NYC 2027 Q1](<https://platformday.com/2027-nyc-q1/>) | NYC | DevOps / SRE | [USD 75 - USD 149 (listed offers; types vary)](<https://platformday.com/2027-nyc-q1/>) | [Register](<https://luma.com/platformday-nyc-2027-q1>) | Official structured data; [source 1](<https://developers.events/all-events.json>), [source 2](<https://platformday.com/2027-nyc-q1/>) |
 | 2027-02-26 | [SREday NYC 2027 Q1](<https://sreday.com/2027-nyc-q1/>) | NYC | DevOps / SRE | [USD 75 - USD 149 (listed offers; types vary)](<https://sreday.com/2027-nyc-q1/>) | [Register](<https://luma.com/sreday-nyc-2027-q1>) | Official structured data; [source 1](<https://developers.events/all-events.json>), [source 2](<https://sreday.com/2027-nyc-q1/>) |
 | 2027-03-02 | [LLMday NYC 2027 Q1](<https://llmday.com/2027-nyc-q1/>) | NYC | AI | [USD 75 - USD 149 (listed offers; types vary)](<https://llmday.com/2027-nyc-q1/>) | [Register](<https://luma.com/llmday-nyc-2027-q1>) | Official structured data; [source 1](<https://developers.events/all-events.json>), [source 2](<https://llmday.com/2027-nyc-q1/>) |
-| 2027-03-04 - 2027-03-05 | [AI Agents Summit 2027](<https://aiagentssummit.com/>) | Las Vegas, NV | AI | [USD 299 - USD 999 (listed offers; types vary)](<https://aiagentssummit.com/>) | [Register](<https://aiagentssummit.com/#register>) | Official structured data; [source 1](<https://events.linuxfoundation.org/calendar/ai-conferences/>), [source 2](<https://aiagentssummit.com/>) |
+| 2027-03-04 - 2027-03-05 | [AI Agents Summit 2027](<https://aiagentssummit.com/>) | Las Vegas, NV | AI | [USD 500 - USD 999 (listed offers; types vary)](<https://aiagentssummit.com/>) | [Register](<https://aiagentssummit.com/#register>) | Official structured data; [source 1](<https://events.linuxfoundation.org/calendar/ai-conferences/>), [source 2](<https://aiagentssummit.com/>) |
 | 2027-03-07 - 2027-03-10 | [HumanX 2027](<https://www.humanx.co/>) | Las Vegas | AI | Not found | Not found | Feed only; [source 1](<https://events.linuxfoundation.org/calendar/ai-conferences/>) |
 | 2027-03-08 | [AWS Women's Community Summit](<https://awsbayarea.com/community-day/2027-womens-summit/>) | San Francisco, CA | Cloud / Kubernetes | Not found | Not found | Feed only; [source 1](<https://developers.events/all-events.json>) |
 | 2027-03-08 - 2027-03-12 | [FABCON 2027 &amp; SQLCON 2027 - SESSIONS](<https://fabriccon.com/>) | Atlanta, GA | Cloud / Kubernetes, Data infrastructure | Not found | [Register](<https://fabriccon.com/tickets>) | Feed only; [source 1](<https://developers.events/all-events.json>) |
