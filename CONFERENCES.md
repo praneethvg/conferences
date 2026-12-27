@@ -1,8 +1,8 @@
 # US AI and infrastructure conferences
 
-Last refreshed: **2026-12-26T18:08:53.690Z**. Window: **2026-12-26 <= event start < 2027-12-26 (UTC)**; ongoing events are also included.
+Last refreshed: **2026-12-27T18:29:34.970Z**. Window: **2026-12-27 <= event start < 2027-12-27 (UTC)**; ongoing events are also included.
 
-**125 events** | **51 with current official date evidence** | **74 feed-only** | **0 retained from unavailable sources** | **105 source checks needing attention**
+**126 events** | **51 with current official date evidence** | **75 feed-only** | **0 retained from unavailable sources** | **106 source checks needing attention**
 
 Ticket coverage: **16 prices found** | **78 registration/application links found** (including any explicitly stale entries below).
 
@@ -13,7 +13,7 @@ AI and infrastructure receive equal priority: neither has a quota or ranking adv
 | AI | 79 |
 | AI infrastructure | 10 |
 | Cloud / Kubernetes | 24 |
-| DevOps / SRE | 23 |
+| DevOps / SRE | 24 |
 | Data infrastructure | 31 |
 
 ## Upcoming events
@@ -71,6 +71,7 @@ Also browse [VDURA's AI & HPC events calendar](https://www.vdura.com/events/) fo
 | 2027-04-10 | [PGDay Boston 2027](<https://2027.pgdayboston.org/>) | Boston, MA | Data infrastructure | Not found | [Register](<https://2027.pgdayboston.org/registration/>) | Feed only; [source 1](<https://developers.events/all-events.json>) |
 | 2027-04-12 - 2027-04-14 | [SREcon27 Americas](<https://www.usenix.org/conference/srecon27americas>) | Seattle, WA | DevOps / SRE | Not found | [Register](<https://www.usenix.org/conference/316204/registration/form>) | Official page evidence; [source 1](<https://www.usenix.org/conferences>) |
 | 2027-04-13 - 2027-04-15 | [Analytics and Data Summit 2027](<http://andouc.org/>) | Redwood Shores, CA | Data infrastructure | Not found | Not found | Feed only; [source 1](<https://developers.events/all-events.json>) |
+| 2027-04-13 - 2027-04-14 | [Devopsdays Houston](<https://devopsdays.org/events/2027-houston>) | Houston, TX | DevOps / SRE | Not found | Not found | Feed only; [source 1](<https://developers.events/all-events.json>) |
 | 2027-04-13 - 2027-04-15 | [Google Cloud Next 2027](<https://www.googlecloudevents.com/next-vegas>) | Las Vegas | AI, Cloud / Kubernetes | Not found | [Register](<https://www.googlecloudevents.com/flow/googlecloud/next27/vegas/page/tickets>) | Feed only; [source 1](<https://events.linuxfoundation.org/calendar/ai-conferences/>) |
 | 2027-04-13 | [KCD Washington DC](<https://community2.cncf.io/events/details/cncf-kcd-washington-dc-presents-kcd-washington-dc-1/>) | Washington DC, DC | Cloud / Kubernetes | [USD 50 (listed offers; types vary)](<https://community2.cncf.io/events/details/cncf-kcd-washington-dc-presents-kcd-washington-dc-1/>) | [Register](<https://community2.cncf.io/events/details/cncf-kcd-washington-dc-presents-kcd-washington-dc-1/>) | Official structured data; [source 1](<https://developers.events/all-events.json>), [source 2](<https://community2.cncf.io/events/details/cncf-kcd-washington-dc-presents-kcd-washington-dc-1/>) |
 | 2027-04-15 - 2027-04-17 | [2027 Applied Machine Learning Conference](<https://appliedml.us/>) | Charlottesville, VA | AI, Data infrastructure | Not found | [Register](<https://appliedml.us/2027/register/>) | Feed only; [source 1](<https://developers.events/all-events.json>) |
@@ -159,7 +160,7 @@ Counts below are after US/date filtering and merging. Events can appear in multi
 | Discovery source | Events in final list | Only discovery source |
 | --- | ---: | ---: |
 | [confs.tech](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/>) | 7 | 3 |
-| [developers.events](<https://developers.events/all-events.json>) | 62 | 54 |
+| [developers.events](<https://developers.events/all-events.json>) | 63 | 55 |
 | [Linux Foundation AI calendar](<https://events.linuxfoundation.org/calendar/ai-conferences/>) | 45 | 35 |
 | [AI Accelerator Institute](<https://world.aiacceleratorinstitute.com/>) | 17 | 12 |
 
@@ -225,7 +226,7 @@ Discovery failures stop the refresh before replacing this file. Official-page fa
 | [confs.tech 2027/python](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2027/python.json>) | ok | 0 matching US entries before deduplication |
 | [confs.tech 2027/cpp](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2027/cpp.json>) | limited | Topic/year file not published (HTTP 404); this part of discovery is unavailable |
 | [confs.tech 2027/performance](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2027/performance.json>) | limited | Topic/year file not published (HTTP 404); this part of discovery is unavailable |
-| [developers.events](<https://developers.events/all-events.json>) | ok | 7132 records read; 62 matching US entries before deduplication |
+| [developers.events](<https://developers.events/all-events.json>) | ok | 7136 records read; 63 matching US entries before deduplication |
 | [Linux Foundation AI calendar](<https://events.linuxfoundation.org/calendar/ai-conferences/>) | ok | 45 matching US entries before deduplication; calendar-reported dates require organizer verification |
 | [AI Accelerator Institute](<https://world.aiacceleratorinstitute.com/>) | ok | 17 matching US entries before deduplication; organizer calendar dates and supported US cities |
 | [Meta @Scale](<https://atscaleconference.com/>) | limited | No supported upcoming US date evidence; not confirmation that dates are unannounced |
@@ -298,6 +299,7 @@ Discovery failures stop the refresh before replacing this file. Official-page fa
 | [Nashville Microsoft AI Community Day 2027](<https://tndays.com/Nashville27>) | limited | No unambiguous matching official Event data; dates remain feed-only |
 | [PGDay Boston 2027](<https://2027.pgdayboston.org/>) | limited | No unambiguous matching official Event data; dates remain feed-only |
 | [Analytics and Data Summit 2027](<http://andouc.org/>) | limited | No unambiguous matching official Event data; dates remain feed-only |
+| [Devopsdays Houston](<https://devopsdays.org/events/2027-houston>) | limited | No unambiguous matching official Event data; dates remain feed-only |
 | [Google Cloud Next 2027](<https://www.googlecloudevents.com/next-vegas>) | limited | No unambiguous matching official Event data; dates remain feed-only |
 | [KCD Washington DC](<https://community2.cncf.io/events/details/cncf-kcd-washington-dc-presents-kcd-washington-dc-1/>) | ok | Official event dates and US venue checked |
 | [2027 Applied Machine Learning Conference](<https://appliedml.us/>) | limited | No unambiguous matching official Event data; dates remain feed-only |
