@@ -1,8 +1,8 @@
 # US AI and infrastructure conferences
 
-Last refreshed: **2026-12-31T20:34:18.919Z**. Window: **2026-12-31 <= event start < 2027-12-31 (UTC)**; ongoing events are also included.
+Last refreshed: **2027-01-01T20:53:35.756Z**. Window: **2027-01-01 <= event start < 2028-01-01 (UTC)**; ongoing events are also included.
 
-**126 events** | **51 with current official date evidence** | **75 feed-only** | **0 retained from unavailable sources** | **106 source checks needing attention**
+**126 events** | **51 with current official date evidence** | **75 feed-only** | **0 retained from unavailable sources** | **115 source checks needing attention**
 
 Ticket coverage: **16 prices found** | **78 registration/application links found** (including any explicitly stale entries below).
 
@@ -48,7 +48,7 @@ Also browse [VDURA's AI & HPC events calendar](https://www.vdura.com/events/) fo
 | 2027-02-25 | [PLATFORMday NYC 2027 Q1](<https://platformday.com/2027-nyc-q1/>) | NYC | DevOps / SRE | [USD 75 - USD 149 (listed offers; types vary)](<https://platformday.com/2027-nyc-q1/>) | [Register](<https://luma.com/platformday-nyc-2027-q1>) | Official structured data; [source 1](<https://developers.events/all-events.json>), [source 2](<https://platformday.com/2027-nyc-q1/>) |
 | 2027-02-26 | [SREday NYC 2027 Q1](<https://sreday.com/2027-nyc-q1/>) | NYC | DevOps / SRE | [USD 75 - USD 149 (listed offers; types vary)](<https://sreday.com/2027-nyc-q1/>) | [Register](<https://luma.com/sreday-nyc-2027-q1>) | Official structured data; [source 1](<https://developers.events/all-events.json>), [source 2](<https://sreday.com/2027-nyc-q1/>) |
 | 2027-03-02 | [LLMday NYC 2027 Q1](<https://llmday.com/2027-nyc-q1/>) | NYC | AI | [USD 75 - USD 149 (listed offers; types vary)](<https://llmday.com/2027-nyc-q1/>) | [Register](<https://luma.com/llmday-nyc-2027-q1>) | Official structured data; [source 1](<https://developers.events/all-events.json>), [source 2](<https://llmday.com/2027-nyc-q1/>) |
-| 2027-03-04 - 2027-03-05 | [AI Agents Summit 2027](<https://aiagentssummit.com/>) | Las Vegas, NV | AI | [USD 500 - USD 999 (listed offers; types vary)](<https://aiagentssummit.com/>) | [Register](<https://aiagentssummit.com/#register>) | Official structured data; [source 1](<https://events.linuxfoundation.org/calendar/ai-conferences/>), [source 2](<https://aiagentssummit.com/>) |
+| 2027-03-04 - 2027-03-05 | [AI Agents Summit 2027](<https://aiagentssummit.com/>) | Las Vegas, NV | AI | [USD 699 - USD 1,299 (listed offers; types vary)](<https://aiagentssummit.com/>) | [Register](<https://aiagentssummit.com/#register>) | Official structured data; [source 1](<https://events.linuxfoundation.org/calendar/ai-conferences/>), [source 2](<https://aiagentssummit.com/>) |
 | 2027-03-07 - 2027-03-10 | [HumanX 2027](<https://www.humanx.co/>) | Las Vegas | AI | Not found | Not found | Feed only; [source 1](<https://events.linuxfoundation.org/calendar/ai-conferences/>) |
 | 2027-03-08 | [AWS Women's Community Summit](<https://awsbayarea.com/community-day/2027-womens-summit/>) | San Francisco, CA | Cloud / Kubernetes | Not found | Not found | Feed only; [source 1](<https://developers.events/all-events.json>) |
 | 2027-03-08 - 2027-03-12 | [FABCON 2027 &amp; SQLCON 2027 - SESSIONS](<https://fabriccon.com/>) | Atlanta, GA | Cloud / Kubernetes, Data infrastructure | Not found | [Register](<https://fabriccon.com/tickets>) | Feed only; [source 1](<https://developers.events/all-events.json>) |
@@ -208,15 +208,6 @@ Discovery failures stop the refresh before replacing this file. Official-page fa
 
 | Source | Status | Detail |
 | --- | --- | --- |
-| [confs.tech 2026/data](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2026/data.json>) | ok | 0 matching US entries before deduplication |
-| [confs.tech 2026/devops](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2026/devops.json>) | ok | 0 matching US entries before deduplication |
-| [confs.tech 2026/sre](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2026/sre.json>) | ok | 0 matching US entries before deduplication |
-| [confs.tech 2026/networking](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2026/networking.json>) | ok | 0 matching US entries before deduplication |
-| [confs.tech 2026/general](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2026/general.json>) | ok | 0 matching US entries before deduplication |
-| [confs.tech 2026/opensource](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2026/opensource.json>) | ok | 0 matching US entries before deduplication |
-| [confs.tech 2026/python](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2026/python.json>) | ok | 0 matching US entries before deduplication |
-| [confs.tech 2026/cpp](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2026/cpp.json>) | ok | 0 matching US entries before deduplication |
-| [confs.tech 2026/performance](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2026/performance.json>) | ok | 0 matching US entries before deduplication |
 | [confs.tech 2027/data](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2027/data.json>) | ok | 4 matching US entries before deduplication |
 | [confs.tech 2027/devops](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2027/devops.json>) | ok | 2 matching US entries before deduplication |
 | [confs.tech 2027/sre](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2027/sre.json>) | ok | 2 matching US entries before deduplication |
@@ -226,6 +217,15 @@ Discovery failures stop the refresh before replacing this file. Official-page fa
 | [confs.tech 2027/python](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2027/python.json>) | ok | 0 matching US entries before deduplication |
 | [confs.tech 2027/cpp](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2027/cpp.json>) | limited | Topic/year file not published (HTTP 404); this part of discovery is unavailable |
 | [confs.tech 2027/performance](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2027/performance.json>) | limited | Topic/year file not published (HTTP 404); this part of discovery is unavailable |
+| [confs.tech 2028/data](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2028/data.json>) | limited | Topic/year file not published (HTTP 404); this part of discovery is unavailable |
+| [confs.tech 2028/devops](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2028/devops.json>) | limited | Topic/year file not published (HTTP 404); this part of discovery is unavailable |
+| [confs.tech 2028/sre](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2028/sre.json>) | limited | Topic/year file not published (HTTP 404); this part of discovery is unavailable |
+| [confs.tech 2028/networking](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2028/networking.json>) | limited | Topic/year file not published (HTTP 404); this part of discovery is unavailable |
+| [confs.tech 2028/general](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2028/general.json>) | limited | Topic/year file not published (HTTP 404); this part of discovery is unavailable |
+| [confs.tech 2028/opensource](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2028/opensource.json>) | limited | Topic/year file not published (HTTP 404); this part of discovery is unavailable |
+| [confs.tech 2028/python](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2028/python.json>) | limited | Topic/year file not published (HTTP 404); this part of discovery is unavailable |
+| [confs.tech 2028/cpp](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2028/cpp.json>) | limited | Topic/year file not published (HTTP 404); this part of discovery is unavailable |
+| [confs.tech 2028/performance](<https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2028/performance.json>) | limited | Topic/year file not published (HTTP 404); this part of discovery is unavailable |
 | [developers.events](<https://developers.events/all-events.json>) | ok | 7139 records read; 63 matching US entries before deduplication |
 | [Linux Foundation AI calendar](<https://events.linuxfoundation.org/calendar/ai-conferences/>) | ok | 45 matching US entries before deduplication; calendar-reported dates require organizer verification |
 | [AI Accelerator Institute](<https://world.aiacceleratorinstitute.com/>) | ok | 17 matching US entries before deduplication; organizer calendar dates and supported US cities |
